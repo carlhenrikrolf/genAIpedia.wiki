@@ -1,1 +1,1 @@
-<img width="208" height="150" alt="hallucipedia-logo" src="https://github.com/user-attachments/assets/4e4f4391-287b-470e-b217-732e51194d7d" />
+Hallucigenia—a creature of the Cambrian period. So alien to later organisms was it, that scientists have struggled for years to figure out what is up and what is down.
