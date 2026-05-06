@@ -1,0 +1,1 @@
+Wanting is associated with a large number of brain areas such as the ventral tegmental area and the striatum. Liking is more specific.
