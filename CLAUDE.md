@@ -2,6 +2,9 @@
 
 This is the [hallucipedia](https://github.com/carlhenrikrolf/hallucipedia) GitHub wiki. Style is Wikipedia-like: encyclopedic, third person, structured with headings, no first person.
 
+## Mathematical formatting
+Using latex is encouraged whenever relevant.
+
 ## Reference formatting
 
 GitHub wikis use the Gollum renderer, which does **not** support standard Markdown footnotes (`[^1]` / `[^1]: ...`). Use HTML anchors, in the same shape as Wikipedia's cite-ref / cite-note pairs, so that each note can carry a `^` backlink to where it was cited (and `^ a b c …` when cited more than once).
@@ -21,13 +24,13 @@ First mention.<sup id="cite_ref-2_0">[[2]](#cite_note-2)</sup>
 Later mention.<sup id="cite_ref-2_1">[[2]](#cite_note-2)</sup>
 ```
 
-### Notes section
+### References section
 
 Each note is anchored with `<a name="cite_note-N"></a>` so the inline `#cite_note-N` href lands on it. The note then begins with backlink(s) to the citation site(s).
 
 **Single-use note** — one `^` linking back to the single citation site:
 ```
-## Notes
+## References
 
 <a name="cite_note-1"></a>**1.** [^](#cite_ref-1) Author, A. (Year). Title. *Journal*, vol(issue), pages.
 ```

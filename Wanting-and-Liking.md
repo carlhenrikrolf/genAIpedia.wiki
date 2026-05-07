@@ -52,7 +52,7 @@ The more general hunger/satiety case is documented in Berridge (1991).<sup id="c
 
 ## Computational model: dynamic incentive salience
 
-Zhang et al. (2009) proposed a formal computational model of incentive salience designed to capture exactly the dissociations the wanting/liking framework predicts.<sup id="cite_ref-10">[[10]](#cite_note-10)</sup> The central move is to factorise the value of a cued reward into two terms: a learned, model-free Pavlovian or temporal-difference cache **V(s)** that records the historical association between the cue and the outcome's hedonic impact, and a multiplicative state parameter **κ** that scales that cache by the organism's current physiological need. Wanting at time *t* is then not the cached value itself but the product **κ(t) · V(s)** — a dynamic, state-rescaled signal that can change instantaneously with physiology even when the underlying associative cache is unchanged.
+Zhang et al. (2009) proposed a formal computational model of incentive salience designed to capture exactly the dissociations the wanting/liking framework predicts.<sup id="cite_ref-10">[[10]](#cite_note-10)</sup> The central move is to factorise the value of a cued reward into two terms: a learned, model-free Pavlovian or temporal-difference cache $V(s)$ that records the historical association between the cue and the outcome's hedonic impact, and a multiplicative state parameter $\kappa$ that scales that cache by the organism's current physiological need. Wanting at time $t$ is then not the cached value itself but the product $\kappa(t) \cdot V(s)$ — a dynamic, state-rescaled signal that can change instantaneously with physiology even when the underlying associative cache is unchanged.
 
 The model fits the single-unit ventral-pallidum recordings of Tindell et al. (2009).<sup id="cite_ref-6_1">[[6]](#cite_note-6)</sup> Individual neurons that previously coded the lever cue with negative or neutral firing rates upgrade their firing on the first sodium-depleted trial, in step with the behavioural switch from disliking to wanting and ahead of any retasting of the salt. The κ parameter is naturally identified with mesolimbic dopaminergic gain modulated by hypothalamic and brainstem signals about sodium status; $V(s)$ corresponds to learned associative value; their product is the moment-by-moment incentive salience that drives approach.
 
@@ -99,7 +99,7 @@ One can ask distinct common-currency questions about each component separately:
 
 The term **preference** is sometimes used as a deliberately neutral alternative, agnostic as to whether the relevant component is liking, wanting, or some composite. In technical animal behaviour, however, "preference" often reduces to a wanting measure (e.g., conditioned place preference tracks approach behaviour, not hedonic reaction). Caution is warranted when the word appears without further specification.
 
-## Notes
+## References
 
 <a name="cite_note-1"></a>**1.** [^](#cite_ref-1) Berridge, K. C., & Robinson, T. E. (2003). Parsing reward. *Trends in Neurosciences*, 26(9), 507–513.
 
