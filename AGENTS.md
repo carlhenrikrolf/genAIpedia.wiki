@@ -12,6 +12,12 @@ Wikis use [GitHub's open-source Markup library](https://github.com/github/markup
 
 Don't use the following characters in your wiki page's titles: \ / : * ? " < > |. Users on certain operating systems won't be able to work with filenames containing these characters. Be sure to write your content using a markup language that matches the extension, or your content won't render properly.
 
+## Tables and Figures
+
+Using tables is encouraged when appropriate.
+
+Making diagrams in [Mermaid](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams) is encouraged when appropriate.
+
 ## Mathematics
 
 You can assume a deep knowledge of applied mathematics (but not necessarily of pure). Using latex is encouraged whenever relevant. `$...$` is appropriate for inline mathematics and, e.g., `$$...$$` can be used for larger expression. It is good practice to relate mathematics to examples. Motivational examples relate the formalism to real-world natural processes and engineering problems. Explaining a differential equation through chemical dynamics is a motivational example. Illustrative examples sacrifice realism for clarity and use analogies to explain concepts. Explaining epistemic logic through the muddy children problem is an illustrative example.
