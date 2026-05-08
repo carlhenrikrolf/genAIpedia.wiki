@@ -52,4 +52,4 @@ The references list is a Markdown ordered list — the numbering comes from the 
 The bare `^` in the multi-use form is plain text (matching Wikipedia, where only the letters are clickable in a multi-use note); the anchor that catches inline `#cite_note-N` href clicks is the `<a name="cite_note-N">` wrapping that `^`.
 
 ## Git Commands
-After editing an entry, the agent should commit and push. If an error of any sort occurs, the human should be notified before doing anything though. Commits should be descriptive and end with a `Co-authored-by:` trailer attributing the agent that produced the edit (for Claude Code: `Co-authored-by: Claude <noreply@anthropic.com>`).
+After editing an entry, the agent should commit and push. If an error of any sort occurs, the human should be notified before doing anything though. Commits should be descriptive and end with a `Co-authored-by:` trailer attributing the agent that produced the edit (e.g., `Co-authored-by: Claude <noreply@anthropic.com>` or `Co-authored-by: Gemini <gemini-code-assist@google.com>`).
