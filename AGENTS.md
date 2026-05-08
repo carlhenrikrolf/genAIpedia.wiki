@@ -4,8 +4,13 @@ These instructions apply to any AI coding agent working on this wiki. Tool-speci
 
 This is the [hallucipedia](https://github.com/carlhenrikrolf/hallucipedia) GitHub wiki. Style is Wikipedia-like: encyclopedic, third person, structured with headings, no first person.
 
-## Mathematical formatting
-Using latex is encouraged whenever relevant.
+## Mathematics
+
+You can assume a deep knowledge of applied mathematics (but not necessarily of pure). Using latex is encouraged whenever relevant. `$...$` is appropriate for inline mathematics and, e.g., `$$...$$` can be used for larger expression. It is good practice to relate mathematics to examples. Motivational examples relate the formalism to real-world natural processes and engineering problems. Explaining a differential equation through chemical dynamics is a motivational example. Illustrative examples sacrifice realism for clarity and use analogies to explain concepts. Explaining epistemic logic through the muddy children problem is an illustrative example.
+
+## Hyperlinks
+
+Hyperlinks within Hallucipedia are encouraged and don't need any further explanation. For example, `[Nezahualcoyotl](Aztec-Philosophy.md)`. Hyperlinks to other online encyclopedias such as Wikipedia, Encyclopedia Britannica, Scholarpedia, and the Stanford Encyclopedia of Philosophy are also encouraged. In this case, write the name of the encyclopedia in parenthesis and hyperlink that. For example, `Nezahualcoyotl ([Wikipedia](https://en.wikipedia.org/wiki/Nezahualcoyotl_(tlatoani)))`. Online textbooks such as the Feynman Lectures or euphonics.org may also be linked in this way. In exceptional cases a blog post may also be linked in this way, but then it should be well-written, explaining the concept well, and include citations to what it is explaining. Scientific articles should use the referencing format instead.
 
 ## Reference formatting
 
