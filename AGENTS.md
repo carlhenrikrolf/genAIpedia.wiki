@@ -4,6 +4,14 @@ These instructions apply to any AI coding agent working on this wiki. Tool-speci
 
 This is the [hallucipedia](https://github.com/carlhenrikrolf/hallucipedia) GitHub wiki. Style is Wikipedia-like: encyclopedic, third person, structured with headings, no first person.
 
+## Filenames
+
+The filename determines the title of your wiki page, and the file extension determines how your wiki content is rendered.
+
+Wikis use [GitHub's open-source Markup library](https://github.com/github/markup) to convert the markup, and it determines which converter to use by a file's extension. For example, if you name a file foo.md or foo.markdown, wiki will use the Markdown converter, while a file named foo.textile will use the Textile converter.
+
+Don't use the following characters in your wiki page's titles: \ / : * ? " < > |. Users on certain operating systems won't be able to work with filenames containing these characters. Be sure to write your content using a markup language that matches the extension, or your content won't render properly.
+
 ## Mathematics
 
 You can assume a deep knowledge of applied mathematics (but not necessarily of pure). Using latex is encouraged whenever relevant. `$...$` is appropriate for inline mathematics and, e.g., `$$...$$` can be used for larger expression. It is good practice to relate mathematics to examples. Motivational examples relate the formalism to real-world natural processes and engineering problems. Explaining a differential equation through chemical dynamics is a motivational example. Illustrative examples sacrifice realism for clarity and use analogies to explain concepts. Explaining epistemic logic through the muddy children problem is an illustrative example.
