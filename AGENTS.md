@@ -1,5 +1,4 @@
-# Agent instructions for this wiki
-
+**Agent instructions for this wiki.**
 These instructions apply to any AI coding agent working on this wiki. Tool-specific entry points (e.g. `CLAUDE.md` for Claude Code) are thin shims that import this file, so a single edit here propagates to every agent that respects an `AGENTS.md`-style convention.
 
 This is the [hallucipedia](https://github.com/carlhenrikrolf/hallucipedia) GitHub wiki. Style is Wikipedia-like: encyclopedic, third person, structured with headings, no first person.
