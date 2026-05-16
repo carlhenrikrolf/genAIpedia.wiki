@@ -2,7 +2,7 @@
 
 ## Background
 
-[#background](#background)
+<!-- [#background](#background) -->
 
 Valence is widely treated, in both psychology and philosophy, as a bipolar dimension with pleasure or appetitive states on one pole, displeasure or aversive states on the other, and a neutral midpoint. The dominant psychological model treats it as one axis among several (alongside arousal, motivational intensity, and discrete-emotion features). Russell & Carroll (1999) defend the bipolar reading against independent-unipolar alternatives such as Watson's positive-affect/negative-affect (PA/NA) framework.<sup><a name="cite_ref-1_0" href="#cite_note-1">[1]</a></sup>
 
@@ -12,13 +12,13 @@ The question "what makes valence valenced?" can therefore be sharpened. Constitu
 
 ## Philosophical accounts of valence asymmetry
 
-[#philosophical-accounts-of-valence-asymmetry](#philosophical-accounts-of-valence-asymmetry)
+<!-- [#philosophical-accounts-of-valence-asymmetry](#philosophical-accounts-of-valence-asymmetry) -->
 
 Most of the analytic philosophical literature focuses on the asymmetry between pleasure and pain rather than valence in the broad sense. The dominant frameworks divide over what kind of property pain's unpleasantness (and pleasure's pleasantness) is.
 
 ### Hedonic-tone or intrinsic-quality views
 
-[#hedonic-tone-or-intrinsic-quality-views](#hedonic-tone-or-intrinsic-quality-views)
+<!-- [#hedonic-tone-or-intrinsic-quality-views](#hedonic-tone-or-intrinsic-quality-views) -->
 
 On the hedonic-tone view, experiences are made pleasant or painful by a phenomenal quality intrinsic to them. Stuart Rachels' "Is Unpleasantness Intrinsic to Unpleasant Experiences?" defends the position by elimination, surveying four candidates — that unpleasantness consists in (i) representing bodily damage, (ii) inclining the subject to fight its continuation, (iii) the subject's disliking it, or (iv) features intrinsic to the experience — and arguing for (iv).<sup><a name="cite_ref-2" href="#cite_note-2">[2]</a></sup> Joseph Mendola gives the strongest version of the asymmetry claim, holding that a complete characterisation of pain's phenomenal state requires "committing mention of its intrinsic disvalue."<sup><a name="cite_ref-3" href="#cite_note-3">[3]</a></sup>
 
@@ -26,7 +26,7 @@ The intrinsic-quality view is vulnerable to a circularity objection: if the "int
 
 ### Evaluativism
 
-[#evaluativism](#evaluativism)
+<!-- [#evaluativism](#evaluativism) -->
 
 Evaluativism, developed by David Bain, Bennett Helm, and Michael Tye, holds that pain experiences contain (in addition to sensory content) **evaluative content** representing a bodily state as bad for the subject. The non-valence property doing the work is **representational content** of a specific kind. Bain's "What Makes Pains Unpleasant?" elaborates the view and defends it against imperativist alternatives;<sup><a name="cite_ref-5" href="#cite_note-5">[5]</a></sup> Helm's "Felt Evaluations" frames the same idea for the broader space of emotions.<sup><a name="cite_ref-6" href="#cite_note-6">[6]</a></sup>
 
@@ -34,7 +34,7 @@ The asymmetry candidate is the *valence of the representational content*: pain r
 
 ### Imperative theory of pain
 
-[#imperative-theory-of-pain](#imperative-theory-of-pain)
+<!-- [#imperative-theory-of-pain](#imperative-theory-of-pain) -->
 
 Imperativism, developed principally by Colin Klein and Richard Hall, treats pain experiences as **commands** rather than descriptions.<sup><a name="cite_ref-7_0" href="#cite_note-7">[7]</a></sup><sup><a name="cite_ref-8" href="#cite_note-8">[8]</a></sup> A perception represents *that the world is some way* and is evaluable as true or false; a pain represents *do something* — protect that body part, stop bearing weight — and is evaluable as satisfied or unsatisfied. Manolo Martínez extends the account with a formal treatment of imperative content.<sup><a name="cite_ref-9" href="#cite_note-9">[9]</a></sup>
 
@@ -44,7 +44,7 @@ Imperativism is among the cleanest defences against the circularity worry, becau
 
 ### Componential asymmetry
 
-[#componential-asymmetry](#componential-asymmetry)
+<!-- [#componential-asymmetry](#componential-asymmetry) -->
 
 Murat Aydede's "An Analysis of Pleasure Vis-à-Vis Pain" argues for a structural asymmetry in the *composition* of pain and pleasure experiences.<sup><a name="cite_ref-11" href="#cite_note-11">[11]</a></sup> Aydede distinguishes:
 
@@ -57,13 +57,13 @@ The asymmetry is most cleanly present in bodily pain. For emotional negative-val
 
 ## Structural and behavioural asymmetries
 
-[#structural-and-behavioural-asymmetries](#structural-and-behavioural-asymmetries)
+<!-- [#structural-and-behavioural-asymmetries](#structural-and-behavioural-asymmetries) -->
 
 A second family of asymmetries concerns observable structural differences between positively and negatively valenced states. These are typically treated as *downstream* of valence rather than constitutive of it: features whose pattern follows from whatever the underlying constitutive property turns out to be.
 
 ### Negativity bias and attentional priority
 
-[#negativity-bias-and-attentional-priority](#negativity-bias-and-attentional-priority)
+<!-- [#negativity-bias-and-attentional-priority](#negativity-bias-and-attentional-priority) -->
 
 Negative valence shows systematically greater impact than positive valence at matched magnitudes across attention, memory, learning, and judgement. Baumeister and colleagues' review "Bad Is Stronger Than Good" documents the asymmetry across bad events, bad feedback, bad emotions, bad parents, and stereotypes.<sup><a name="cite_ref-15" href="#cite_note-15">[15]</a></sup> Rozin & Royzman's "Negativity Bias, Negativity Dominance, and Contagion" distinguishes four sub-patterns: negative potency, steeper negative gradients, negativity dominance, and negative differentiation.<sup><a name="cite_ref-16" href="#cite_note-16">[16]</a></sup>
 
@@ -71,7 +71,7 @@ The non-valence candidate is **processing or attentional priority**: negative va
 
 ### Heavy-tailed valence
 
-[#heavy-tailed-valence](#heavy-tailed-valence)
+<!-- [#heavy-tailed-valence](#heavy-tailed-valence) -->
 
 The Heavy-Tailed Valence hypothesis, associated with Andrés Gómez-Emilsson and the Qualia Research Institute, proposes that the intensity distribution of negative valence has a substantially longer tail than the positive distribution.<sup><a name="cite_ref-17" href="#cite_note-17">[17]</a></sup> Survey evidence cited in support comes primarily from extreme-state self-reports (cluster headaches, kidney stones, severe trauma versus orgasm, MDMA, meditative bliss). The candidate non-valence property is the **shape of the intensity distribution**.
 
@@ -79,7 +79,7 @@ The hypothesis is methodologically contested. Self-report of extreme states is i
 
 ### Action tendency and motivational intensity
 
-[#action-tendency-and-motivational-intensity](#action-tendency-and-motivational-intensity)
+<!-- [#action-tendency-and-motivational-intensity](#action-tendency-and-motivational-intensity) -->
 
 Classical appraisal theory associates negative emotions with withdrawal, avoidance, or freezing and positive emotions with approach, exploration, and engagement. Frijda's *The Emotions* and the appraisal-theoretic tradition emphasise emotion-specific action tendencies.<sup><a name="cite_ref-19" href="#cite_note-19">[19]</a></sup> Barbara Fredrickson's broaden-and-build theory extends the asymmetry from action to cognition, holding that positive emotions broaden thought–action repertoires while negative emotions narrow them.<sup><a name="cite_ref-20" href="#cite_note-20">[20]</a></sup>
 
@@ -91,7 +91,7 @@ The implication is that the approach/withdrawal mapping is **orthogonal** to val
 
 ### Temporal persistence
 
-[#temporal-persistence](#temporal-persistence)
+<!-- [#temporal-persistence](#temporal-persistence) -->
 
 A series of studies by Philippe Verduyn and colleagues using daily-diary and recall methods finds substantial differences in how long different emotions last.<sup><a name="cite_ref-24" href="#cite_note-24">[24]</a></sup> Verduyn & Lavrijsen's study of 27 emotions found sadness to be significantly longer-lasting than any other emotion; shame, surprise, fear, disgust, boredom and relief grouped at the short end; on the positive side, hope lasted significantly longer than several short-duration negative emotions.<sup><a name="cite_ref-25" href="#cite_note-25">[25]</a></sup> The aggregate finding is not "negative > positive in duration" but a more nuanced pattern in which rumination-prone emotions outlast action-tendency-driven ones regardless of valence.
 
@@ -105,7 +105,7 @@ Temporal persistence is plausibly a downstream consequence of an underlying asym
 
 ### Rumination and savoring
 
-[#rumination-and-savoring](#rumination-and-savoring)
+<!-- [#rumination-and-savoring](#rumination-and-savoring) -->
 
 Rumination, the spontaneous and repetitive cognitive engagement with negatively valenced content, was identified by Susan Nolen-Hoeksema as a major determinant of depression duration.<sup><a name="cite_ref-26" href="#cite_note-26">[26]</a></sup> The positive analogue, **savoring**, was systematised by Bryant & Veroff and Quoidbach and colleagues, who decomposed it into specific strategies (present-moment focus, positive memory reactivation, sharing with others, behavioural display).<sup><a name="cite_ref-27" href="#cite_note-27">[27]</a></sup><sup><a name="cite_ref-28" href="#cite_note-28">[28]</a></sup> Feldman, Joormann & Johnson developed the Responses to Positive Affect questionnaire, which maps Nolen-Hoeksema's rumination framework onto positive affect by distinguishing positive rumination from dampening.<sup><a name="cite_ref-29" href="#cite_note-29">[29]</a></sup>
 
@@ -119,7 +119,7 @@ The candidate non-valence property here is **automaticity of self-sustaining cog
 
 ### Wanting and liking dissociation
 
-[#wanting-and-liking-dissociation](#wanting-and-liking-dissociation)
+<!-- [#wanting-and-liking-dissociation](#wanting-and-liking-dissociation) -->
 
 Kent Berridge and colleagues distinguish [wanting and liking](Wanting-and-Liking) as two dissociable components of reward, with separable neural substrates. The dissociation bears on valence asymmetry in at least three ways:
 
@@ -131,13 +131,13 @@ The candidate non-valence property is the **decomposition of valenced experience
 
 ## Neuroscientific coding asymmetries
 
-[#neuroscientific-coding-asymmetries](#neuroscientific-coding-asymmetries)
+<!-- [#neuroscientific-coding-asymmetries](#neuroscientific-coding-asymmetries) -->
 
 A signed-scalar representation of valence — one variable with positive and negative values — is symmetric by construction. Several lines of neuroscientific evidence argue that the brain does not use a signed-scalar code but instead implements valence through asymmetric coding principles.
 
 ### Separate channels with mutual inhibition
 
-[#separate-channels-with-mutual-inhibition](#separate-channels-with-mutual-inhibition)
+<!-- [#separate-channels-with-mutual-inhibition](#separate-channels-with-mutual-inhibition) -->
 
 Hagihara & Lüthi's work on the amygdala intercalated clusters shows that two anatomically distinct cell populations — ITCdm and ITCvm — code negative and positive valence respectively, with reciprocal inhibitory connectivity.<sup><a name="cite_ref-32" href="#cite_note-32">[32]</a></sup> Similarly, in the basolateral amygdala, *Rspo2*-expressing neurons code negative valence while *Ppp1r1b*-expressing neurons code positive valence, with mutual inhibition mediated by parvalbumin interneurons. The coding principle is two channels with cross-inhibition rather than a single bidirectional signal.
 
@@ -145,7 +145,7 @@ Whether this counts as a deep coding asymmetry depends on the level of analysis.
 
 ### Opponent neuromodulators
 
-[#opponent-neuromodulators](#opponent-neuromodulators)
+<!-- [#opponent-neuromodulators](#opponent-neuromodulators) -->
 
 Daw, Kakade & Dayan proposed that dopamine and serotonin form opponent processes encoding running-average reward and punishment, with different time constants.<sup><a name="cite_ref-33" href="#cite_note-33">[33]</a></sup> On this account, positive and negative valence are not computed by inverting one signal but by two systems with distinct dynamics, recruiting different neuromodulators and operating over different timescales. The framework explains the rise of phasic dopamine to aversive cues (predicted by the model) and connects to Solomon & Corbit's opponent-process theory at the implementation level.
 
@@ -153,19 +153,19 @@ Empirical support for the dopamine side is well-established;<sup><a name="cite_r
 
 ### Hedonic hotspots and coldspots
 
-[#hedonic-hotspots-and-coldspots](#hedonic-hotspots-and-coldspots)
+<!-- [#hedonic-hotspots-and-coldspots](#hedonic-hotspots-and-coldspots) -->
 
 Berridge & Kringelbach map a finer-grained coding asymmetry within structures classically associated with reward.<sup><a name="cite_ref-30_1" href="#cite_note-30">[30]</a></sup> The medial shell of the nucleus accumbens and the ventral pallidum each contain a small **hedonic hotspot** in which mu-, delta-, and kappa-opioid agonists enhance objective liking reactions to sweet taste, and an anatomically separate **coldspot** in which the same agonists oppositely suppress liking reactions. The same neurochemical signal has opposite hedonic consequences depending on a sub-millimetre anatomical address — a coding principle finer than "different brain areas for different valence."
 
 ### Asymmetric reinforcement-learning parameters
 
-[#asymmetric-reinforcement-learning-parameters](#asymmetric-reinforcement-learning-parameters)
+<!-- [#asymmetric-reinforcement-learning-parameters](#asymmetric-reinforcement-learning-parameters) -->
 
 Risk-sensitive reinforcement-learning models implement asymmetry through differential learning rates for positive and negative prediction errors. Mihatsch & Neuneier's formulation and the empirical extension by Niv, Edlund, Dayan & O'Doherty document asymmetric prediction-error coding in human striatal activity.<sup><a name="cite_ref-35" href="#cite_note-35">[35]</a></sup> Palminteri & Lebreton review the broader literature on confirmation-bias-like asymmetries in human reinforcement learning, in which the learning rate for outcomes consistent with the chosen action exceeds that for inconsistent outcomes — a sign-dependent rather than sign-symmetric update rule.<sup><a name="cite_ref-36" href="#cite_note-36">[36]</a></sup>
 
 ## Critiques and open questions
 
-[#critiques-and-open-questions](#critiques-and-open-questions)
+<!-- [#critiques-and-open-questions](#critiques-and-open-questions) -->
 
 Several systematic worries cut across the candidate accounts.
 
@@ -181,7 +181,7 @@ Several systematic worries cut across the candidate accounts.
 
 ## See also
 
-[#see-also](#see-also)
+<!-- [#see-also](#see-also) -->
 
 - [Wanting and Liking](Wanting-and-Liking)
 - [Ambivalence](Ambivalence)
@@ -191,7 +191,7 @@ Several systematic worries cut across the candidate accounts.
 
 ## References
 
-[#references](#references)
+<!-- [#references](#references) -->
 
 1. <a name="cite_note-1">^</a> <sup>*[a](#cite_ref-1_0)*</sup> Russell, J. A., & Carroll, J. M. (1999). On the bipolarity of positive and negative affect. *Psychological Bulletin*, 125(1), 3–30.
 
