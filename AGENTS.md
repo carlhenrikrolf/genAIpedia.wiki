@@ -3,13 +3,22 @@ These instructions apply to any AI coding agent working on this wiki. Tool-speci
 
 This is the [hallucipedia](https://github.com/carlhenrikrolf/hallucipedia) GitHub wiki. Style is Wikipedia-like: encyclopedic, third person, structured with headings, no first person.
 
+## More on Style
+
+I often want to answer questions relating to hypotheses about the world. This means that I may prime AIs with my thoughts and conceptualisations on various topics. This does not mean that I want articles to repeat my hypotheses. I want original sources framed in their own words (encyclopedia-like) but highlighted such that my questions and concerns are clearly addressed.
+
 ## Filenames
 
-The filename determines the title of your wiki page, and the file extension determines how your wiki content is rendered.
+The filename determines the title of your wiki page, and the file extension determines how your wiki content is rendered. 
+
 
 Wikis use [GitHub's open-source Markup library](https://github.com/github/markup) to convert the markup, and it determines which converter to use by a file's extension. For example, if you name a file foo.md or foo.markdown, wiki will use the Markdown converter, while a file named foo.textile will use the Textile converter.
 
 Don't use the following characters in your wiki page's titles: \ / : * ? " < > |. Users on certain operating systems won't be able to work with filenames containing these characters. Be sure to write your content using a markup language that matches the extension, or your content won't render properly.
+
+## Headers
+
+Note that no `#...`/`<h1>...</h1>` title is needed! A header will automatically be added according to the name of the file (with the `.md` extension removed and `-`s replaced by spaces). For subsections please use `##` and for subsubsections `###`.
 
 ## Tables and Figures
 
@@ -65,4 +74,4 @@ The references list is a Markdown ordered list — the numbering comes from the 
 The bare `^` in the multi-use form is plain text (matching Wikipedia, where only the letters are clickable in a multi-use note); the anchor that catches inline `#cite_note-N` href clicks is the `<a name="cite_note-N">` wrapping that `^`.
 
 ## Git Commands
-After editing an entry, the agent should commit and push. If an error of any sort occurs, the human should be notified before doing anything though. Commits should be descriptive and end with a `Co-authored-by:` trailer attributing the agent that produced the edit (e.g., `Co-authored-by: Claude <noreply@anthropic.com>` or `Co-authored-by: Gemini <gemini-code-assist@google.com>`).
+After editing an entry, the agent should commit and push. If an error of any sort occurs, the human should be notified before doing anything though. Commits should be descriptive and end with a `Co-authored-by:` trailer attributing the agent that produced the edit (e.g., `Co-authored-by: Claude <noreply@anthropic.com>` or `Co-authored-by: Gemini <gemini-code-assist@google.com>`). This is of course not necessary if an agent is in a situation where it cannot access git or the repository.
