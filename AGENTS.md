@@ -24,7 +24,7 @@ Note that no `#...`/`<h1>...</h1>` title is needed! A header will automatically 
 
 Using tables is encouraged when appropriate.
 
-Making diagrams in [Mermaid](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams) is encouraged when appropriate.
+Making diagrams in [Mermaid](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams) is encouraged when appropriate. Useful kinds of diagrams include, but are not limited to: [flowcharts](https://mermaid.ai/open-source/syntax/flowchart.html), [state diagrams](https://mermaid.ai/open-source/syntax/stateDiagram.html), [pie charts](https://mermaid.ai/open-source/syntax/pie.html), [quadrant charts](https://mermaid.ai/open-source/syntax/quadrantChart.html) (scatter plot), [mindmaps](https://mermaid.ai/open-source/syntax/mindmap.html) (tree), [timelines](https://mermaid.ai/open-source/syntax/timeline.html), [xy charts](https://mermaid.ai/open-source/syntax/xyChart.html) (line plots), [radar](https://mermaid.ai/open-source/syntax/radar.html) (spiderweb), [treemaps](https://mermaid.ai/open-source/syntax/treemap.html) ("square pie"), [Venn diagrams](https://mermaid.ai/open-source/syntax/venn.html), and [treeview](https://mermaid.ai/open-source/syntax/treeView.html) (cladogram).
 
 ## Mathematics
 
