@@ -4,7 +4,7 @@ Hallucigenia—a creature of the Cambrian period. So alien to later organisms wa
 
 **Measurement Theory**.
 [Torgerson's Conjecture](Torgerson's-Conjecture.md)
-[Cross-Modality Matching](Cross\-Modality-Matching.md).
+[Cross-Modality Matching](Cross-Modality-Matching.md).
 
 
 **Neuroscience**.
