@@ -1,0 +1,81 @@
+<svg viewBox="0 0 520 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Body shading: rounded, cel-shaded look -->
+    <radialGradient id="bodyGrad" cx="38%" cy="30%" r="80%">
+      <stop offset="0%"  stop-color="#7fd3e8"/>
+      <stop offset="45%" stop-color="#46aacb"/>
+      <stop offset="100%" stop-color="#27708f"/>
+    </radialGradient>
+    <linearGradient id="spineGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%"  stop-color="#2c627a"/>
+      <stop offset="100%" stop-color="#9fe0f0"/>
+    </linearGradient>
+    <radialGradient id="cheek" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff9fb0" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ff9fb0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- ===== MASCOT (centered around x=260) ===== -->
+
+  <!-- Spines: 7 pairs, tapered teardrops, bold outline, gradient fill -->
+  <g stroke="#173c4d" stroke-width="3" stroke-linejoin="round">
+    <!-- each spine is a slim leaf/teardrop shape -->
+    <path d="M 150 150 Q 142 100 138 66 Q 150 96 162 148 Z" fill="url(#spineGrad)"/>
+    <path d="M 185 138 Q 180 92 177 56 Q 190 90 198 137 Z" fill="url(#spineGrad)"/>
+    <path d="M 222 131 Q 220 84 219 48 Q 232 86 235 131 Z" fill="url(#spineGrad)"/>
+    <path d="M 258 129 Q 258 82 258 44 Q 270 84 271 129 Z" fill="url(#spineGrad)"/>
+    <path d="M 294 131 Q 296 84 298 48 Q 305 86 307 132 Z" fill="url(#spineGrad)"/>
+    <path d="M 331 138 Q 336 92 340 56 Q 344 92 344 138 Z" fill="url(#spineGrad)"/>
+    <path d="M 366 150 Q 374 100 380 66 Q 380 100 378 150 Z" fill="url(#spineGrad)"/>
+  </g>
+
+  <!-- Legs: 7 pairs, chubby little limbs with two soft claws -->
+  <g stroke="#173c4d" stroke-width="3" fill="#3f9bbd" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 150 172 q -6 30 -8 46 q -4 8 1 10 q 5 1 6 -5 q 3 4 7 1 q 3 -3 -1 -8 q 4 -22 6 -42 Z"/>
+    <path d="M 188 165 q -4 30 -5 46 q -3 8 2 10 q 5 1 5 -5 q 4 4 7 0 q 2 -3 -2 -8 q 2 -22 3 -42 Z"/>
+    <path d="M 226 160 q -3 30 -3 46 q -2 8 3 9 q 5 0 4 -6 q 4 3 7 -1 q 2 -3 -3 -7 q 1 -22 1 -42 Z"/>
+    <path d="M 260 159 q 0 30 0 46 q 0 8 5 8 q 5 0 3 -6 q 4 3 7 -2 q 1 -4 -4 -6 q -1 -22 -1 -42 Z"/>
+    <path d="M 296 160 q 3 30 3 46 q 2 8 7 7 q 4 -1 1 -7 q 4 2 6 -3 q 1 -4 -4 -6 q -2 -21 -3 -41 Z"/>
+    <path d="M 332 165 q 5 30 6 45 q 3 8 8 6 q 4 -1 0 -7 q 4 2 6 -3 q 1 -4 -4 -6 q -3 -20 -5 -40 Z"/>
+    <path d="M 368 172 q 7 29 9 44 q 4 8 8 5 q 4 -2 -1 -7 q 4 1 6 -4 q 0 -4 -5 -5 q -4 -20 -6 -39 Z"/>
+  </g>
+
+  <!-- Body: fat friendly curved tube -->
+  <path d="M 150 161 Q 264 120 380 161"
+        stroke="#173c4d" stroke-width="34" fill="none" stroke-linecap="round"/>
+  <path d="M 150 161 Q 264 120 380 161"
+        stroke="url(#bodyGrad)" stroke-width="27" fill="none" stroke-linecap="round"/>
+  <!-- soft top highlight along the back -->
+  <path d="M 168 150 Q 264 119 364 150"
+        stroke="#cdeef7" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Head: big rounded bulb on the right -->
+  <circle cx="392" cy="160" r="30" fill="#173c4d"/>
+  <circle cx="392" cy="160" r="26" fill="url(#bodyGrad)"/>
+  <!-- blush cheek -->
+  <ellipse cx="384" cy="172" rx="11" ry="7" fill="url(#cheek)"/>
+  <!-- big expressive eye -->
+  <ellipse cx="399" cy="155" rx="11" ry="13" fill="#ffffff"/>
+  <ellipse cx="400" cy="157" rx="7.5" ry="9.5" fill="#173c4d"/>
+  <circle cx="403" cy="153" r="2.6" fill="#ffffff"/>
+  <circle cx="397" cy="160" r="1.4" fill="#ffffff"/>
+  <!-- tiny smile -->
+  <path d="M 378 170 q 6 6 13 3" stroke="#173c4d" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+
+  <!-- ===== WORDMARK ===== -->
+  <text x="260" y="320"
+        font-family="'Trebuchet MS', 'Segoe UI', Verdana, sans-serif"
+        font-size="46" font-weight="bold"
+        text-anchor="middle" letter-spacing="0.5">
+    <tspan fill="#27708f">gen</tspan><tspan fill="#173c4d">AI</tspan><tspan fill="#27708f">pedia</tspan>
+  </text>
+
+  <!-- ===== SUBTITLE ===== -->
+  <text x="260" y="350"
+        font-family="'Trebuchet MS', 'Segoe UI', Verdana, sans-serif"
+        font-size="16" font-style="italic"
+        text-anchor="middle" fill="#5a7d8e">
+    The AI-Hallucinated Encyclopedia
+  </text>
+</svg>
