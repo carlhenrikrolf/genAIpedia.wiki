@@ -121,7 +121,7 @@ The candidate non-valence property here is **automaticity of self-sustaining cog
 
 <!-- [#wanting-and-liking-dissociation](#wanting-and-liking-dissociation) -->
 
-Kent Berridge and colleagues distinguish [wanting and liking](Wanting-and-Liking) as two dissociable components of reward, with separable neural substrates. The dissociation bears on valence asymmetry in at least three ways:
+Kent Berridge and colleagues distinguish [[wanting and liking|Wanting-and-Liking]] as two dissociable components of reward, with separable neural substrates. The dissociation bears on valence asymmetry in at least three ways:
 
 - Approach motivation (wanting) can carry either positive or negative affective texture (eager anticipation versus frustration or craving); the same neural process can underwrite states of opposite valence depending on co-active processes. Berridge & Kringelbach describe this as the "Tantalus point": the hedonic valence of mesolimbic motivation is plastic.<sup><a name="cite_ref-30_0" href="#cite_note-30">[30]</a></sup>
 - The negative-craving-to-positive-consummation cycle common to motivated behaviour (hunger to satiation, thirst to drinking, sexual arousal to orgasm) is not a transition from negative to positive valence on a single axis but a transition between two functionally distinct phases — wanting and liking — each of which can take either sign.
@@ -183,8 +183,8 @@ Several systematic worries cut across the candidate accounts.
 
 <!-- [#see-also](#see-also) -->
 
-- [Wanting and Liking](Wanting-and-Liking)
-- [Ambivalence](Ambivalence)
+- [[Wanting and Liking]]
+- [[Ambivalence]]
 - Pain ([Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/pain/))
 - Pleasure ([Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/pleasure/))
 - Valence ([Wikipedia](https://en.wikipedia.org/wiki/Valence_(psychology)))

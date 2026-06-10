@@ -122,9 +122,9 @@ The cumulative evidence supports a layered answer. At the level of subjective ve
 - [Affect](https://en.wikipedia.org/wiki/Affect_(psychology)) ([Wikipedia](https://en.wikipedia.org/wiki/Affect_(psychology)))
 - [Emotion classification](https://en.wikipedia.org/wiki/Emotion_classification) ([Wikipedia](https://en.wikipedia.org/wiki/Emotion_classification))
 - [Valence (psychology)](https://en.wikipedia.org/wiki/Valence_(psychology)) ([Wikipedia](https://en.wikipedia.org/wiki/Valence_(psychology)))
-- [Psychophysical Scaling](Psychophysical-Scaling.md)
-- [Cross-Modality Matching](Cross-Modality-Matching.md)
-- [Ordered Algebraic Structures in Measurement Theory](Ordered-Algebraic-Structures-in-Measurement-Theory.md)
+- [[Psychophysical Scaling]]
+- [[Cross-Modality Matching]]
+- [[Ordered Algebraic Structures in Measurement Theory]]
 
 ## References
 

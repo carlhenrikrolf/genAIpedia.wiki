@@ -66,9 +66,9 @@ The table below summarises the trajectory of the method's interpretation.
 - [Stevens's power law](https://en.wikipedia.org/wiki/Stevens%27s_power_law) ([Wikipedia](https://en.wikipedia.org/wiki/Stevens%27s_power_law))
 - [Psychophysics](https://en.wikipedia.org/wiki/Psychophysics) ([Wikipedia](https://en.wikipedia.org/wiki/Psychophysics))
 - [Multimodal integration](https://en.wikipedia.org/wiki/Multimodal_integration) ([Wikipedia](https://en.wikipedia.org/wiki/Multimodal_integration))
-- [Psychophysical Scaling](Psychophysical-Scaling.md)
-- [Bipolarity of Valence](Bipolarity-of-Valence.md)
-- [Ordered Algebraic Structures in Measurement Theory](Ordered-Algebraic-Structures-in-Measurement-Theory.md)
+- [[Psychophysical Scaling]]
+- [[Bipolarity of Valence]]
+- [[Ordered Algebraic Structures in Measurement Theory]]
 
 ## References
 

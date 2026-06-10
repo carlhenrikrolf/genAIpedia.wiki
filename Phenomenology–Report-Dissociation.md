@@ -78,7 +78,7 @@ The interpretive problem motivating much recent interest is whether a language m
 - Explanatory gap ([Wikipedia](https://en.wikipedia.org/wiki/Explanatory_gap))
 - Introspection ([Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/introspection/))
 - Sense of agency ([Wikipedia](https://en.wikipedia.org/wiki/Sense_of_agency))
-- [Imagery](Imagery.md)
+- [[Imagery]]
 
 ## References
 

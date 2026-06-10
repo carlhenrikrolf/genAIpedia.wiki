@@ -62,7 +62,7 @@ In the Thurstonian framework ([Wikipedia](https://en.wikipedia.org/wiki/Thurston
 
 - [Interval order](https://en.wikipedia.org/wiki/Interval_order) (Wikipedia)
 - [Partially ordered set](https://en.wikipedia.org/wiki/Partially_ordered_set) (Wikipedia)
-- [Psychophysical Scaling](Psychophysical-Scaling.md)
+- [[Psychophysical Scaling]]
 
 ## References
 

@@ -134,7 +134,7 @@ The cautious modern reading is that Torgerson identified a real and deep *indete
 * [Stevens's power law](https://en.wikipedia.org/wiki/Stevens%27s_power_law) (Wikipedia)
 * [Theory of conjoint measurement](https://en.wikipedia.org/wiki/Theory_of_conjoint_measurement) (Wikipedia)
 * [Lightness](https://en.wikipedia.org/wiki/Lightness) (Wikipedia)
-* [Wanting and Liking](Wanting-and-Liking.md)
+* [[Wanting and Liking]]
 
 ## References
 

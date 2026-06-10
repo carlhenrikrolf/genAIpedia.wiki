@@ -137,13 +137,13 @@ A final framing device, offered tentatively. When remembered utility *does* come
 - **Does affective type 3 exist at all, and for which components?** The introspective and Currie–Ravenscroft view says no; the everything-is-type-2 view and the robust reading of quasi-emotions leave room for yes. A decisive test would need to separate a *felt-but-tagged-as-imagined valence* from both dry evaluation and present-tense induction — something no current instrument does.
 - **Is the vision–emotion asymmetry general or graded?** The same three-way analysis could be applied modality by modality. Sound is an intermediate case worth probing: a tune can be vividly imagined (type-3-like) yet apparently without inducing the *pleasantness* of consonance, while still inducing a *desire* to hear it played — suggesting that the imagined-vs-induced split may fall differently for the sensory and the hedonic aspects of the same content. Taste is a further test case, since it carries strong intrinsic valence yet is among the modalities most often reported absent in imagery.
 - **Could the scales be fixed?** Distinguishing the three types would require, at minimum, pairing a vividness rating with a present-mood probe before and after the imagery task (to detect induction) and an explicit "did you relive it or know it?" judgment in the style of Tulving's remember/know paradigm.<sup><a name="cite_ref-1_c" href="#cite_note-1">[1]</a></sup>
-- **Relevance to machine affect.** The distinction bears on whether a system that can *report* a past or hypothetical valenced state thereby *has* any present valenced state — the noetic/autonoetic gap restated for artificial agents (see [LLM Consciousness](LLM-Consciousness.md) and [Wanting and Liking](Wanting-and-Liking.md)). The human case warns against inferring induction (type 2) from evaluative report (type 1).
+- **Relevance to machine affect.** The distinction bears on whether a system that can *report* a past or hypothetical valenced state thereby *has* any present valenced state — the noetic/autonoetic gap restated for artificial agents (see [[LLM Consciousness]] and [[Wanting and Liking]]). The human case warns against inferring induction (type 2) from evaluative report (type 1).
 
 ## See also
 
-- [Ambivalence](Ambivalence.md)
-- [Wanting and Liking](Wanting-and-Liking.md)
-- [LLM Consciousness](LLM-Consciousness.md)
+- [[Ambivalence]]
+- [[Wanting and Liking]]
+- [[LLM Consciousness]]
 - Aphantasia ([Wikipedia](https://en.wikipedia.org/wiki/Aphantasia))
 - Mental imagery ([Wikipedia](https://en.wikipedia.org/wiki/Mental_image))
 - Phenomenology ([Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/archives/sum2018/entries/phenomenology/))

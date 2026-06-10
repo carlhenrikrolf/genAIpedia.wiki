@@ -62,8 +62,8 @@ Gärdenfors notes that different quality dimensions can have different topologic
 - [Convex cone](https://en.wikipedia.org/wiki/Convex_cone) (Wikipedia)
 - [CIE 1931 color space](https://en.wikipedia.org/wiki/CIE_1931_color_space) (Wikipedia)
 - [Opponent process](https://en.wikipedia.org/wiki/Opponent_process) (Wikipedia)
-- [Psychophysical Scaling](Psychophysical-Scaling.md)
-- [Barycentric Algebra](Barycentric-Algebra.md)
+- [[Psychophysical Scaling]]
+- [[Barycentric Algebra]]
 
 ## References
 

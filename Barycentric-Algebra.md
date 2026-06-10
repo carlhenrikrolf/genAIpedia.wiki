@@ -56,7 +56,7 @@ $$\mathrm{Join}(S, v_k) = \{\lambda s + (1-\lambda) v_k : s \in S,\; \lambda \in
 
 This recursive construction produces the standard simplex as a special case and highlights the role of the convex combination operation at each stage.
 
-However, not every barycentric algebra is a simplex. The visible colour gamut, for instance, is a convex body whose extreme points form a continuous curve (the spectral locus) rather than a finite set of vertices (see [Geometry of Colour Perception](Geometry-of-Colour-Perception.md)).<sup><a name="cite_ref-7" href="#cite_note-7">[7]</a></sup>
+However, not every barycentric algebra is a simplex. The visible colour gamut, for instance, is a convex body whose extreme points form a continuous curve (the spectral locus) rather than a finite set of vertices (see [[Geometry of Colour Perception]]).<sup><a name="cite_ref-7" href="#cite_note-7">[7]</a></sup>
 
 ## Applications
 
@@ -75,8 +75,8 @@ The set of probability distributions on a finite set is a simplex, and mixing of
 
 - [Convex set](https://en.wikipedia.org/wiki/Convex_set) (Wikipedia)
 - [Simplex](https://en.wikipedia.org/wiki/Simplex) (Wikipedia)
-- [Geometry of Colour Perception](Geometry-of-Colour-Perception.md)
-- [Psychophysical Scaling](Psychophysical-Scaling.md)
+- [[Geometry of Colour Perception]]
+- [[Psychophysical Scaling]]
 
 ## References
 

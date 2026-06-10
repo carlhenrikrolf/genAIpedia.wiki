@@ -72,8 +72,8 @@ Aczél's theorem characterises the continuous associative commutative operations
 - [Monoid](https://en.wikipedia.org/wiki/Monoid) (Wikipedia)
 - [Principal homogeneous space](https://en.wikipedia.org/wiki/Principal_homogeneous_space) (Wikipedia)
 - [Grothendieck group](https://en.wikipedia.org/wiki/Grothendieck_group) (Wikipedia)
-- [Psychophysical Scaling](Psychophysical-Scaling.md)
-- [Semiorder](Semiorder.md)
+- [[Psychophysical Scaling]]
+- [[Semiorder]]
 
 ## References
 

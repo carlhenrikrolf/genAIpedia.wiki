@@ -1,7 +1,7 @@
 **Agent instructions for this wiki.**
 These instructions apply to any AI coding agent working on this wiki. Tool-specific entry points (e.g. `CLAUDE.md` for Claude Code) are thin shims that import this file, so a single edit here propagates to every agent that respects an `AGENTS.md`-style convention.
 
-This is the [hallucipedia](https://github.com/carlhenrikrolf/hallucipedia) GitHub wiki. Style is Wikipedia-like: encyclopedic, third person, structured with headings, no first person.
+This is [genAIpedia](https://github.com/carlhenrikrolf/genAIpedia/wiki) GitHub wiki. Style is Wikipedia-like: encyclopedic, third person, structured with headings, no first person.
 
 ## More on Style
 
@@ -32,7 +32,11 @@ You can assume a deep knowledge of applied mathematics (but not necessarily of p
 
 ## Hyperlinks
 
-Hyperlinks within Hallucipedia are encouraged and don't need any further explanation. For example, `[Nezahualcoyotl](Aztec-Philosophy.md)`. Hyperlinks to other online encyclopedias such as Wikipedia, Encyclopedia Britannica, Scholarpedia, and the Stanford Encyclopedia of Philosophy are also encouraged. In this case, write the name of the encyclopedia in parenthesis and hyperlink that. For example, `Nezahualcoyotl ([Wikipedia](https://en.wikipedia.org/wiki/Nezahualcoyotl_(tlatoani)))`. Online textbooks such as the Feynman Lectures or euphonics.org may also be linked in this way. In exceptional cases a blog post may also be linked in this way, but then it should be well-written, explaining the concept well, and include citations to what it is explaining. Scientific articles should use the referencing format instead.
+Hyperlinks within genAIpedia are encouraged. Use GitHub's native wiki-link (Gollum) syntax for internal links: `[[Aztec Philosophy]]` links to the `Aztec-Philosophy.md` page (GitHub treats spaces and hyphens as equivalent when resolving the target). When the link text should differ from the page name, put the display text first and the page name after a pipe: `[[Nezahualcoyotl|Aztec-Philosophy]]`.
+
+Do **not** write internal links as `[Aztec Philosophy](Aztec-Philosophy.md)` or as a full URL like `[Aztec Philosophy](https://github.com/carlhenrikrolf/genAIpedia/wiki/Aztec-Philosophy.md)`. Any link whose target ends in `.md`—relative *or* absolute—is 302-redirected by GitHub to the raw Markdown file (`raw.githubusercontent.com/...`) instead of the compiled wiki page, which is not desired. The `[[...]]` form renders to the compiled page, never hardcodes the repository name (so it survives repo renames), and automatically becomes a "create this page" link when the target does not yet exist.
+
+Hyperlinks to other online encyclopedias such as Wikipedia, Encyclopedia Britannica, Scholarpedia, and the Stanford Encyclopedia of Philosophy are also encouraged. In this case, write the name of the encyclopedia in parenthesis and hyperlink that. For example, `Nezahualcoyotl ([Wikipedia](https://en.wikipedia.org/wiki/Nezahualcoyotl_(tlatoani)))`. Online textbooks such as the Feynman Lectures or euphonics.org may also be linked in this way. In exceptional cases a blog post may also be linked in this way, but then it should be well-written, explaining the concept well, and include citations to what it is explaining. Scientific articles should use the referencing format instead.
 
 ## Reference formatting
 

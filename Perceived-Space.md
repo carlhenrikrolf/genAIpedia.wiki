@@ -49,9 +49,9 @@ Whether perception honours these axioms determines which geometries are admissib
 
 $$ds^2 = \sum_{i,j} g_{ij}(\mathbf{x})\,dx^i\,dx^j,$$
 
-whose **Gaussian curvature** $K$ classifies the homogeneous spaces: $K<0$ hyperbolic, $K=0$ Euclidean, $K>0$ elliptic. (See also [Geometry of Colour Perception](Geometry-of-Colour-Perception.md) for the parallel, and contested, use of a Riemannian metric in a perceptual quality space.)
+whose **Gaussian curvature** $K$ classifies the homogeneous spaces: $K<0$ hyperbolic, $K=0$ Euclidean, $K>0$ elliptic. (See also [[Geometry of Colour Perception]] for the parallel, and contested, use of a Riemannian metric in a perceptual quality space.)
 
-The axioms are not guaranteed to hold. For *similarity* or conceptual spaces, Tversky (1977) demonstrated violations of all three: judged similarity is often asymmetric, an item is not always maximally similar to itself, and the triangle inequality can fail.<sup><a name="cite_ref-7" href="#cite_note-7">[7]</a></sup> As an illustrative example, the judged dissimilarity of Jamaica to Russia may exceed that of Jamaica to Cuba plus Cuba to Russia. This is a strong warning that a psychological "distance" need not be a metric; it does not, however, transfer automatically to experienced *physical* space, which is a different object. Suppes (1977) framed the question axiomatically for visual space and found the answer underdetermined rather than decisively negative, in part because tests of symmetry and the triangle inequality are confounded by the response method.<sup><a name="cite_ref-8" href="#cite_note-8">[8]</a></sup> The metric status of perceived space is thus best treated as open. (The broader programme of stating such axioms is treated in [Ordered Algebraic Structures in Measurement Theory](Ordered-Algebraic-Structures-in-Measurement-Theory.md) and [Algebraic Psychophysics](Algebraic-Psychophysics.md).)
+The axioms are not guaranteed to hold. For *similarity* or conceptual spaces, Tversky (1977) demonstrated violations of all three: judged similarity is often asymmetric, an item is not always maximally similar to itself, and the triangle inequality can fail.<sup><a name="cite_ref-7" href="#cite_note-7">[7]</a></sup> As an illustrative example, the judged dissimilarity of Jamaica to Russia may exceed that of Jamaica to Cuba plus Cuba to Russia. This is a strong warning that a psychological "distance" need not be a metric; it does not, however, transfer automatically to experienced *physical* space, which is a different object. Suppes (1977) framed the question axiomatically for visual space and found the answer underdetermined rather than decisively negative, in part because tests of symmetry and the triangle inequality are confounded by the response method.<sup><a name="cite_ref-8" href="#cite_note-8">[8]</a></sup> The metric status of perceived space is thus best treated as open. (The broader programme of stating such axioms is treated in [[Ordered Algebraic Structures in Measurement Theory]] and [[Algebraic Psychophysics]].)
 
 ### The inverse problem
 
@@ -158,7 +158,7 @@ which would tie perceived extent tightly to local discrimination density: a regi
 
 $$\psi(\phi)=k\,\phi^{\beta},$$
 
-that need not track discrimination density at all.<sup><a name="cite_ref-38" href="#cite_note-38">[38]</a></sup> (These scaling laws are treated in [Psychophysical Scaling](Psychophysical-Scaling.md).) Empirically the two come apart — suprathreshold size estimates can be insensitive to factors that strongly affect thresholds — and the two‑point threshold is in any case a poor index of acuity because it is confounded by stimulus intensity.<sup><a name="cite_ref-39" href="#cite_note-39">[39]</a></sup> Whether the tactile anisotropy is fundamentally a discrimination‑density (Fechnerian) effect arising from receptive‑field geometry, or a suprathreshold (Stevensian) magnitude effect arising from a distorted body model, is unresolved; the careful statement is that perceived tactile distance varies systematically with skin region and orientation by an amount that is dissociable from two‑point acuity.
+that need not track discrimination density at all.<sup><a name="cite_ref-38" href="#cite_note-38">[38]</a></sup> (These scaling laws are treated in [[Psychophysical Scaling]].) Empirically the two come apart — suprathreshold size estimates can be insensitive to factors that strongly affect thresholds — and the two‑point threshold is in any case a poor index of acuity because it is confounded by stimulus intensity.<sup><a name="cite_ref-39" href="#cite_note-39">[39]</a></sup> Whether the tactile anisotropy is fundamentally a discrimination‑density (Fechnerian) effect arising from receptive‑field geometry, or a suprathreshold (Stevensian) magnitude effect arising from a distorted body model, is unresolved; the careful statement is that perceived tactile distance varies systematically with skin region and orientation by an amount that is dissociable from two‑point acuity.
 
 ### Remapping into external space
 
@@ -170,7 +170,7 @@ Thermal sensation has little spatial resolution of its own and is conveniently g
 
 ## Pain
 
-The spatial structure of pain (see [Psychophysics of Pain](Psychophysics-of-Pain.md)) is degraded relative to vision and touch, but in a way more nuanced than simple vagueness. It is useful to separate the sharp, well‑localised pain of the skin from the dull, diffuse pain of deep and internal structures.
+The spatial structure of pain (see [[Psychophysics of Pain]]) is degraded relative to vision and touch, but in a way more nuanced than simple vagueness. It is useful to separate the sharp, well‑localised pain of the skin from the dull, diffuse pain of deep and internal structures.
 
 ### Cutaneous pain
 
@@ -190,7 +190,7 @@ Two distinct ways in which the spatial structure of pain can be "poor" should be
 
 ## Emotion and other feelings
 
-Beyond pain, other affective and interoceptive feelings have a reported spatial structure on the body, though it is coarse and not characterised by a precise geometry. In topographic self‑report studies, participants colour the body regions where they feel a given emotion is activated or deactivated, yielding statistically reliable, culturally consistent **bodily maps of emotions** — anger concentrated in the upper body and hands, sadness in the chest, and so on.<sup><a name="cite_ref-48" href="#cite_note-48">[48]</a></sup> A related study mapped a broader space of subjective feelings along dimensions of bodily and mental saliency, emotionality, and controllability, situating felt sensations within both a bodily topography and an abstract "feeling space."<sup><a name="cite_ref-49" href="#cite_note-49">[49]</a></sup> This literature establishes that the felt body is a substrate for affective as well as nociceptive and tactile localisation, although the maps are obtained by self‑report rather than by the metric tasks used for the exteroceptive senses, and so support claims about topography (which region) more than about metric structure (how far apart). (Related affective constructs are treated in [Bipolarity of Valence](Bipolarity-of-Valence.md) and [Ambivalence](Ambivalence.md).)
+Beyond pain, other affective and interoceptive feelings have a reported spatial structure on the body, though it is coarse and not characterised by a precise geometry. In topographic self‑report studies, participants colour the body regions where they feel a given emotion is activated or deactivated, yielding statistically reliable, culturally consistent **bodily maps of emotions** — anger concentrated in the upper body and hands, sadness in the chest, and so on.<sup><a name="cite_ref-48" href="#cite_note-48">[48]</a></sup> A related study mapped a broader space of subjective feelings along dimensions of bodily and mental saliency, emotionality, and controllability, situating felt sensations within both a bodily topography and an abstract "feeling space."<sup><a name="cite_ref-49" href="#cite_note-49">[49]</a></sup> This literature establishes that the felt body is a substrate for affective as well as nociceptive and tactile localisation, although the maps are obtained by self‑report rather than by the metric tasks used for the exteroceptive senses, and so support claims about topography (which region) more than about metric structure (how far apart). (Related affective constructs are treated in [[Bipolarity of Valence]] and [[Ambivalence]].)
 
 ## Integration across the senses
 
@@ -248,12 +248,12 @@ and integrates when a common cause is probable but segregates the estimates when
 
 ## See also
 
-- [Geometry of Colour Perception](Geometry-of-Colour-Perception.md)
-- [Psychophysics of Pain](Psychophysics-of-Pain.md)
-- [Cross Modality Matching](Cross-Modality-Matching.md)
-- [Psychophysical Scaling](Psychophysical-Scaling.md)
-- [Algebraic Psychophysics](Algebraic-Psychophysics.md)
-- [Ordered Algebraic Structures in Measurement Theory](Ordered-Algebraic-Structures-in-Measurement-Theory.md)
+- [[Geometry of Colour Perception]]
+- [[Psychophysics of Pain]]
+- [[Cross Modality Matching]]
+- [[Psychophysical Scaling]]
+- [[Algebraic Psychophysics]]
+- [[Ordered Algebraic Structures in Measurement Theory]]
 - Visual space ([Wikipedia](https://en.wikipedia.org/wiki/Visual_space))
 - Multisensory integration ([Wikipedia](https://en.wikipedia.org/wiki/Multisensory_integration))
 - Sound localization ([Wikipedia](https://en.wikipedia.org/wiki/Sound_localization))

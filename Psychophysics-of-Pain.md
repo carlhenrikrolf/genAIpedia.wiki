@@ -102,8 +102,8 @@ This interpretation is empirically testable: if the target valence group is genu
 
 ## See also
 
-- [Psychophysical Measurement of Subjective Wellbeing](Psychophysical-Measurement-of-Subjective-Wellbeing.md)
-- [Wanting and Liking](Wanting-and-Liking.md)
+- [[Psychophysical Measurement of Subjective Wellbeing]]
+- [[Wanting and Liking]]
 
 ## References
 

@@ -48,7 +48,7 @@ Magnitude estimation produces unbounded, uncategorised responses — precisely t
 
 2. **Unsigned magnitudes.** Classical magnitude estimation was developed for Category 1 quantities in the psychophysical taxonomy — loudness, brightness, weight — which are unsigned magnitudes with a natural floor (silence, darkness) but no bipolar zero. Affective valence, if it is a bipolar quantity with a meaningful zero (a Category 3 quantity in the sense of an ordered abelian group), requires signed magnitudes, and Stevens' framework provides no mechanism for establishing or validating the zero point.
 
-3. **Cross-modality matching.** Stevens demonstrated that subjects can match magnitudes across modalities (e.g., adjusting a handgrip to match a perceived loudness), and that these matches are consistent with the power law.<sup><a name="cite_ref-7_1" href="#cite_note-7">[7]</a></sup> This convergent validation technique has not been systematically applied to hedonic experience in large-scale surveys, though it has been used in pain measurement (see [Psychophysics of pain § Gracely's verbal descriptor scaling](Psychophysics-of-Pain.md)).
+3. **Cross-modality matching.** Stevens demonstrated that subjects can match magnitudes across modalities (e.g., adjusting a handgrip to match a perceived loudness), and that these matches are consistent with the power law.<sup><a name="cite_ref-7_1" href="#cite_note-7">[7]</a></sup> This convergent validation technique has not been systematically applied to hedonic experience in large-scale surveys, though it has been used in pain measurement (see [[Psychophysics of pain § Gracely's verbal descriptor scaling|Psychophysics-of-Pain]]).
 
 ### Application to health states
 
@@ -70,8 +70,8 @@ Any approach that relies on a "neutral day" anchor faces the problem that indivi
 
 ## See also
 
-- [Psychophysics of Pain](Psychophysics-of-Pain.md)
-- [Wanting and Liking](Wanting-and-Liking.md)
+- [[Psychophysics of Pain]]
+- [[Wanting and Liking]]
 
 ## References
 
