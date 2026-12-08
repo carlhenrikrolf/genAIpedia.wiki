@@ -40,11 +40,11 @@ The most mathematically explicit family formalises mood as a state variable in a
 
 ### Momentary happiness as a weighted history
 
-A widely replicated model expresses momentary self-reported happiness as a discounted linear combination of three trial-wise quantities: certain rewards $\mathrm{CR}_j$, expected values of chosen gambles $\mathrm{EV}_j$, and reward prediction errors $\delta_j$:
+A widely replicated model expresses momentary self-reported happiness as a discounted linear combination of three trial-wise quantities: certain rewards $`\mathrm{CR}_j`$, expected values of chosen gambles $`\mathrm{EV}_j`$, and reward prediction errors $\delta_j$:
 
-$$
+```math
 H(t) \;=\; w_0 \;+\; w_1\sum_{j=1}^{t}\gamma^{\,t-j}\,\mathrm{CR}_j \;+\; w_2\sum_{j=1}^{t}\gamma^{\,t-j}\,\mathrm{EV}_j \;+\; w_3\sum_{j=1}^{t}\gamma^{\,t-j}\,\delta_j ,
-$$
+```
 
 with forgetting factor $0<\gamma<1$.<sup><a name="cite_ref-14" href="#cite_note-14">[14]</a></sup> The headline interpretation is that momentary well-being tracks whether outcomes are *better than expected* rather than how good they are in absolute terms. Formally the model is a linear filter with an exponential kernel; it is a description of report dynamics, not a mechanism, and it does not by itself make happiness causally efficacious.
 
@@ -52,17 +52,17 @@ with forgetting factor $0<\gamma<1$.<sup><a name="cite_ref-14" href="#cite_note-
 
 Extending this, mood has been proposed to represent the *momentum* of reward — a running estimate of whether the environment is improving or deteriorating — with the adaptive rationale that in autocorrelated environments recent trends predict future returns.<sup><a name="cite_ref-15" href="#cite_note-15">[15]</a></sup> The core update is a leaky integrator over prediction errors,
 
-$$
+```math
 m_{t+1} \;=\; (1-\lambda)\,m_t \;+\; \lambda\,\delta_t ,
-$$
+```
 
 equivalently the exponential kernel $m_t=\lambda\sum_{j<t}(1-\lambda)^{t-1-j}\delta_j$, or in continuous time $\tau\dot m = -m + \delta$ with $\tau=1/\lambda$.
 
-Crucially, the same programme posits a *feedback* limb: emotional state biases the perception of outcomes. Experimental and imaging evidence indicated that self-reported mood instability is associated with a positive-feedback effect of emotional state on outcome perception, and simulations showed that such feedback destabilises mood.<sup><a name="cite_ref-16" href="#cite_note-16">[16]</a></sup> The structure can be made explicit by a schematic linearisation (not a formulation given in the source): if perceived outcome is $\hat r_t = r_t + g\,m_t$ and $\delta_t=\hat r_t - V$, then
+Crucially, the same programme posits a *feedback* limb: emotional state biases the perception of outcomes. Experimental and imaging evidence indicated that self-reported mood instability is associated with a positive-feedback effect of emotional state on outcome perception, and simulations showed that such feedback destabilises mood.<sup><a name="cite_ref-16" href="#cite_note-16">[16]</a></sup> The structure can be made explicit by a schematic linearisation (not a formulation given in the source): if perceived outcome is $`\hat r_t = r_t + g\,m_t`$ and $\delta_t=\hat r_t - V$, then
 
-$$
+```math
 m_{t+1} \;=\; \bigl(1-\lambda+\lambda g\bigr)m_t \;+\; \lambda\,(r_t - V),
-$$
+```
 
 so the loop is stable precisely when $|1-\lambda+\lambda g|<1$, which for $0<\lambda\le 1$ reduces to $g<1$. Mood-to-perception gain approaching unity produces runaway excursions — a candidate mechanism for cyclothymic instability. A model in which striatal prediction errors are biased by momentum accounted for additional variance in striatal activity in bipolar disorder but not in matched controls.<sup><a name="cite_ref-17" href="#cite_note-17">[17]</a></sup>
 
@@ -83,9 +83,9 @@ flowchart LR
 
 A generalisation replaces the integrand. Rather than integrating reward prediction errors, mood valence is proposed to be a leaky integral of the agent's appraisals of the *Advantage* of its actions.<sup><a name="cite_ref-18" href="#cite_note-18">[18]</a></sup> With
 
-$$
-A(s,a) \;=\; Q(s,a) - V(s), \qquad M_t \;=\; \lambda\sum_{j<t}(1-\lambda)^{\,t-1-j} A_j ,
-$$
+```math
+A(s,a) \;=\; Q(s,a) - V(s), \qquad M_t \;=\; \lambda\sum_{j\lt t}(1-\lambda)^{\,t-1-j} A_j ,
+```
 
 the integrated quantity measures how much better the chosen action was than the state's baseline, rather than how much better the outcome was than predicted. The functional argument offered is that such a variable can accelerate learning in complex or stochastic environments, and the model is presented as generalising and extending moving-average-of-prediction-error accounts. Notably, $A$ is not itself a feeling: it is a quantity defined on the value function.
 
@@ -93,11 +93,11 @@ the integrated quantity measures how much better the chosen action was than the 
 
 A separate reading is available from average-reward reinforcement learning. In the average-reward formulation the agent maximises
 
-$$
+```math
 \rho \;=\; \lim_{T\to\infty}\frac{1}{T}\,\mathbb{E}\!\left[\sum_{t=1}^{T} r_t\right],
 \qquad
 \tilde V(s) \;=\; \mathbb{E}\!\left[\sum_{t}\bigl(r_t-\rho\bigr)\right],
-$$
+```
 
 and $\rho$ has been proposed to be signalled by tonic dopamine, setting the opportunity cost of time and thereby response vigour.<sup><a name="cite_ref-19" href="#cite_note-19">[19]</a></sup> Identifying mood with $\rho$ is an interpretation rather than a claim made in that work, but it is formally attractive: $\rho$ is a slowly-varying scalar with a principled role in the control problem, and $\tilde V$ makes explicit that all valuation is *relative to* $\rho$. It shares with the momentum account the structure of a long-run average, and differs in averaging reward rather than prediction error.
 
@@ -127,9 +127,9 @@ Mood in its scientific usage has been defined as a relatively enduring affective
 
 The associated formal analysis uses a drift-diffusion model of a two-alternative approach/withdraw decision about a stimulus that may be beneficial or harmful. In the standard form the decision variable evolves as
 
-$$
+```math
 dx \;=\; a\,dt \;+\; \sigma\,dW, \qquad x(0)=z, \qquad \text{decide at } |x| = b,
-$$
+```
 
 with drift $a$, starting point $z$, and threshold $b$. Two dimensions of variation, termed *expectation* and *preparedness*, were shown to suffice for optimal decisions of this kind, modulating both which choice is made and how fast it is made.<sup><a name="cite_ref-28" href="#cite_note-28">[28]</a></sup> The natural reading is that expectation corresponds to the prior bias entering through $z$ (or equivalently the drift offset) and preparedness to the boundary $b$ governing the speed–accuracy trade-off, with the two mapped onto the valence and arousal axes of the circumplex; the specific parameter-to-axis mapping is a reconstruction and should be checked against the full text.
 

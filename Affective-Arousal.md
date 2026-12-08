@@ -32,7 +32,9 @@ Satpute and colleagues note that the role of brainstem nuclei in arousal remains
 
 In the motivational priming account developed by Lang and Bradley, valence indexes *which* motivational system is engaged — appetitive or defensive — and arousal indexes *how strongly*. On this reading arousal is not an independent dimension but the magnitude of a motivational activation vector $m \in \mathbb{R}^n$:
 
-$$a = \lVert m \rVert, \qquad v = \operatorname{sgn}\langle m, u \rangle$$
+```math
+a = \lVert m \rVert, \qquad v = \mathrm{sgn}\langle m, u \rangle
+```
 
 for an appetitive–defensive contrast direction $u$. This makes affective arousal an unsigned magnitude with a natural floor at $m = 0$, a scale type distinct from the bipolar structure attributed to valence (see [[Bipolarity of Valence]] and [[Asymmetries in Valence]]). The polar reading is in tension with the Cartesian presentation of the circumplex, in which arousal is an axis orthogonal to valence rather than a radius.
 
@@ -188,7 +190,9 @@ The dimensions omitted from the circumplex may be better suited to artificial sy
 
 **Power and control.** Empowerment, defined as the channel capacity from an agent's actions to its future sensory states,
 
-$$\mathfrak{E}(s) \;=\; \max_{p(a)} \; I\!\left(A ; S' \mid S = s\right),$$
+```math
+\mathfrak{E}(s) \;=\; \max_{p(a)} \; I\!\left(A ; S' \mid S = s\right),
+```
 
 supplies a formal measure of an agent's control over its environment grounded in the transition structure of a Markov decision process. The welfare relevance of controllability is established independently: the triadic design comparing yoked controllable and uncontrollable stressors isolates control, rather than stressor exposure, as the determining variable.<sup><a name="cite_ref-43" href="#cite_note-43">[43]</a></sup> Candidate non-verbal readouts in deployed systems include conversation-termination preferences, refusal versus deferral, and persistence in agentic tasks.
 

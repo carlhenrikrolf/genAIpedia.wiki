@@ -16,11 +16,11 @@ Translation compatibility in its standard form (a one-directional implication) d
 
 If the compatibility axiom is strengthened to a **biconditional** — $a \leq b \iff a \cdot c \leq b \cdot c$ — then cancellation follows by antisymmetry of the order. This stronger form is sometimes called **order-reflecting** compatibility.
 
-A **cancellative commutative monoid** can always be embedded into an abelian group via the **Grothendieck construction**, which formally introduces inverses. This is how $\mathbb{Z}$ is constructed from $\mathbb{N}$, or $\mathbb{Q}_{>0}$ from $(\mathbb{N}_{>0}, \times)$.<sup><a name="cite_ref-2_2" href="#cite_note-2">[2]</a></sup>
+A **cancellative commutative monoid** can always be embedded into an abelian group via the **Grothendieck construction**, which formally introduces inverses. This is how $\mathbb{Z}$ is constructed from $\mathbb{N}$, or $`\mathbb{Q}_{>0}`$ from $`(\mathbb{N}_{>0}, \times)`$.<sup><a name="cite_ref-2_2" href="#cite_note-2">[2]</a></sup>
 
 ### Pointed ordered monoids
 
-A **pointed ordered monoid** $(M, +, 0, \leq)$ in which $0$ is the least element ($0 \leq m$ for all $m \in M$) provides a natural model for unipolar magnitudes — quantities that range from a minimum (zero, or absence) to unbounded positive values. Examples in psychophysics include loudness, brightness, and pressure intensity. In the *Foundations of Measurement* framework, these correspond to **extensive measurement** structures, which yield ratio-scale representations into $(\mathbb{R}_{\geq 0}, +, \leq)$.<sup><a name="cite_ref-1_1" href="#cite_note-1">[1]</a></sup>
+A **pointed ordered monoid** $(M, +, 0, \leq)$ in which $0$ is the least element ($0 \leq m$ for all $m \in M$) provides a natural model for unipolar magnitudes — quantities that range from a minimum (zero, or absence) to unbounded positive values. Examples in psychophysics include loudness, brightness, and pressure intensity. In the *Foundations of Measurement* framework, these correspond to **extensive measurement** structures, which yield ratio-scale representations into $`(\mathbb{R}_{\geq 0}, +, \leq)`$.<sup><a name="cite_ref-1_1" href="#cite_note-1">[1]</a></sup>
 
 ## Ordered groups
 

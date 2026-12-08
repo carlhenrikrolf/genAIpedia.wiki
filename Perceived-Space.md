@@ -20,7 +20,9 @@ The egocenter is, however, not a sharp anatomical landmark. Its measured locatio
 
 A location is meaningful only relative to a **reference frame**. Frames divide into **egocentric** frames, anchored to the organism and subdividing into eye‑, head‑, trunk‑, and limb‑centred coordinates, and **allocentric** frames, anchored to the external world or to other objects independently of the perceiver's pose.<sup><a name="cite_ref-5" href="#cite_note-5">[5]</a></sup> Maintaining a stable layout while the body moves requires continual *coordinate transformations* between frames. To a first approximation a point expressed in one egocentric frame is carried into the next by a rigid‑body map composed of a rotation $R$ and a translation $\mathbf{t}$,
 
-$$\mathbf{x}_{\text{head}} = R(\boldsymbol{\theta}_{\text{eye}})\,\mathbf{x}_{\text{eye}} + \mathbf{t}_{\text{eye}},\qquad \mathbf{x}_{\text{world}} = R(\boldsymbol{\theta}_{\text{body}})\,\mathbf{x}_{\text{head}} + \mathbf{t}_{\text{body}},$$
+```math
+\mathbf{x}_{\text{head}} = R(\boldsymbol{\theta}_{\text{eye}})\,\mathbf{x}_{\text{eye}} + \mathbf{t}_{\text{eye}},\qquad \mathbf{x}_{\text{world}} = R(\boldsymbol{\theta}_{\text{body}})\,\mathbf{x}_{\text{head}} + \mathbf{t}_{\text{body}},
+```
 
 so that retinal, head, and world coordinates are linked by a chain of such maps parameterised by eye, head, and body posture. The chain is illustrated below; the allocentric (world) frame is partly anchored by gravity, supplied by the balance sense.
 
@@ -47,7 +49,9 @@ $$d(x,x)=0,\qquad d(x,y)=d(y,x)\ \text{(symmetry)},\qquad d(x,z)\le d(x,y)+d(y,z
 
 Whether perception honours these axioms determines which geometries are admissible. Candidate structures form a hierarchy of increasing strength: topological (neighbourhood and order only), projective, **affine** (straight lines, parallelism, and ratios of lengths *along a line*, but no comparison of lengths in different directions), and full **metric** structure, within which the classical homogeneous cases are the Euclidean, hyperbolic, and elliptic geometries. A metric geometry is described locally by a Riemannian line element
 
-$$ds^2 = \sum_{i,j} g_{ij}(\mathbf{x})\,dx^i\,dx^j,$$
+```math
+ds^2 = \sum_{i,j} g_{ij}(\mathbf{x})\,dx^i\,dx^j,
+```
 
 whose **Gaussian curvature** $K$ classifies the homogeneous spaces: $K<0$ hyperbolic, $K=0$ Euclidean, $K>0$ elliptic. (See also [[Geometry of Colour Perception]] for the parallel, and contested, use of a Riemannian metric in a perceptual quality space.)
 
@@ -71,7 +75,9 @@ The alley result has been reproduced and extended many times, and the qualitativ
 
 Subsequent work has eroded the idea of a single fixed curvature. The operational route to curvature is the Gauss–Bonnet relation, which equates the angular excess of a geodesic triangle to the integral of curvature over its area,
 
-$$\left(\sum_{k=1}^{3}\theta_k\right)-\pi=\iint_{T} K\,dA,$$
+```math
+\left(\sum_{k=1}^{3}\theta_k\right)-\pi=\iint_{T} K\,dA,
+```
 
 so that measuring the angles of large triangles in the field estimates $K$. Direct exocentric‑pointing measurements of the horizontal plane in natural environments yielded small and *variable* curvature, with its sign changing as a function of distance, rather than a fixed constant.<sup><a name="cite_ref-14" href="#cite_note-14">[14]</a></sup> A comprehensive review concluded that no single geometry describes visual space, which is better seen as a family of geometries selected by stimulus conditions and by shifts in the subjective meaning of size and distance.<sup><a name="cite_ref-15" href="#cite_note-15">[15]</a></sup> The history of the topic is therefore a sequence of models each repairing a defect of the last, without convergence.
 
@@ -79,7 +85,9 @@ so that measuring the angles of large triangles in the field estimates $K$. Dire
 
 A separate thread questions whether the ingredients of a metric — perceived distances and perceived directions — belong to one space at all. Foley (1972) found that perceived visual *angles* track physical angles closely, whereas the ratio of perceived frontal to perceived in‑depth extent greatly exceeds the physical ratio, and concluded that distance and direction are computed by partly independent processes.<sup><a name="cite_ref-16" href="#cite_note-16">[16]</a></sup> The finding has been refined rather than discarded. It motivated **affine‑contraction** models, in which a perceived layout is an affine transform $\mathbf{x}'=A\mathbf{x}+\mathbf{b}$ of the physical one with the in‑depth axis compressed,
 
-$$A=\operatorname{diag}(1,\,1,\,k),\qquad k\approx 0.5,$$
+```math
+A=\mathrm{diag}(1,\,1,\,k),\qquad k\approx 0.5,
+```
 
 so that in‑depth extents are seen as roughly half of equivalent frontal extents.<sup><a name="cite_ref-17" href="#cite_note-17">[17]</a></sup> It also motivated **perspective‑space** models, in which visual space is a perspective transform of Euclidean space with vanishing points at finite perceived distance, and in which distances and angles again need not form a single space.<sup><a name="cite_ref-18" href="#cite_note-18">[18]</a></sup>
 
@@ -97,20 +105,24 @@ Auditory space is spatially poorer and strongly anisotropic, and its coordinate 
 
 | Dimension | Principal cue | Approximate fidelity |
 |---|---|---|
-| Azimuth (left–right) | interaural time/level difference | high; minimum audible angle $\approx 1$–$3^\circ$ frontally |
+| Azimuth (left–right) | interaural time/level difference | high; minimum audible angle $\approx 1$–$`3^\circ`$ frontally |
 | Elevation (up–down) | pinna spectral notches | coarse |
 | Distance (radial) | intensity, reverberation, spectrum | poor; systematically biased |
 | Front vs back | spectral cues; resolved by head motion | ambiguous when static |
 
 For a spherical head of radius $a$ and sound speed $c$, the interaural time difference as a function of azimuth $\theta$ is approximately the Woodworth relation
 
-$$\mathrm{ITD}(\theta)\approx\frac{a}{c}\,(\theta+\sin\theta).$$
+```math
+\mathrm{ITD}(\theta)\approx\frac{a}{c}\,(\theta+\sin\theta).
+```
 
-Because many source directions share the same $\mathrm{ITD}$ (and interaural level difference), static binaural cues localise a source only to a **cone of confusion** — the locus of directions with constant interaural difference, symmetric about the interaural axis — which produces front–back and up–down ambiguity. As a motivational example, a small head rotation $\dot\theta$ makes $\mathrm{ITD}$ change at a rate $d\,\mathrm{ITD}/dt$ whose sign differs for frontal and rear sources, which is why turning the head resolves the ambiguity (see [Active sensing](#active-sensing-and-self-motion)).
+Because many source directions share the same $\mathrm{ITD}$ (and interaural level difference), static binaural cues localise a source only to a **cone of confusion** — the locus of directions with constant interaural difference, symmetric about the interaural axis — which produces front–back and up–down ambiguity. As a motivational example, a small head rotation $\dot\theta$ makes $\mathrm{ITD}$ change at a rate $`d\,\mathrm{ITD}/dt`$ whose sign differs for frontal and rear sources, which is why turning the head resolves the ambiguity (see [Active sensing](#active-sensing-and-self-motion)).
 
-Directional acuity is summarised by the **minimum audible angle**, smallest straight ahead (about $1$–$3^\circ$ for favourable stimuli) and degrading toward the side and rear.<sup><a name="cite_ref-22" href="#cite_note-22">[22]</a></sup> Auditory *distance* is judged non‑veridically and is well fit by a compressive power law
+Directional acuity is summarised by the **minimum audible angle**, smallest straight ahead (about $1$–$`3^\circ`$ for favourable stimuli) and degrading toward the side and rear.<sup><a name="cite_ref-22" href="#cite_note-22">[22]</a></sup> Auditory *distance* is judged non‑veridically and is well fit by a compressive power law
 
-$$\hat r = k\,r^{\,a},\qquad a\approx 0.4,$$
+```math
+\hat r = k\,r^{\,a},\qquad a\approx 0.4,
+```
 
 so that near sources are overestimated and far sources compressed.<sup><a name="cite_ref-23" href="#cite_note-23">[23]</a></sup> The space is also anisotropic between regions, with poorer performance behind than in front, and different tasks tap different structure: detecting a change in direction and bisecting a spatial interval dissociate, with frontal spatial bisection — but not the minimum audible angle — apparently requiring early visual calibration.<sup><a name="cite_ref-24" href="#cite_note-24">[24]</a></sup> Auditory space is in general calibrated by, and biased toward, vision (see [Integration](#integration-across-the-senses)).
 
@@ -134,7 +146,9 @@ $$\mathbf{f} = \mathbf{a} - \mathbf{g},$$
 
 and cannot by itself separate a translational acceleration $\mathbf{a}$ from a reorientation relative to gravity $\mathbf{g}$ — the tilt–translation ambiguity, a perceptual expression of Einstein's equivalence principle; angular‑velocity signals from the canals are required to resolve it.<sup><a name="cite_ref-31" href="#cite_note-31">[31]</a></sup> As a motivational example, a sustained forward acceleration in a car or aircraft can be felt as a backward tilt, because both produce the same specific force on the otoliths. The canals themselves act as a band‑pass filter on head rotation; in the standard linear model the sensed angular velocity $\omega_s$ relates to true angular velocity $\omega$ by
 
-$$\frac{\omega_s(s)}{\omega(s)} = \frac{\tau_a\tau_d\,s^{2}}{(\tau_a s+1)(\tau_d s+1)},$$
+```math
+\frac{\omega_s(s)}{\omega(s)} = \frac{\tau_a\tau_d\,s^{2}}{(\tau_a s+1)(\tau_d s+1)},
+```
 
 so that constant‑velocity rotation is not sensed, which is why prolonged turning in darkness ceases to be felt.<sup><a name="cite_ref-32" href="#cite_note-32">[32]</a></sup>
 
@@ -152,11 +166,15 @@ A precise distinction is required here, because two different psychophysical qua
 
 The distinction matters because the two relate differently to the underlying scale. On a Fechnerian account, perceived magnitude is built by integrating just‑noticeable differences, so that, with Weber's law $\Delta\phi/\phi=\text{const}$,
 
-$$\psi(\phi)=\int_{\phi_0}^{\phi}\frac{d\phi'}{\Delta\phi(\phi')}\;\propto\;\ln\!\frac{\phi}{\phi_0},$$
+```math
+\psi(\phi)=\int_{\phi_0}^{\phi}\frac{d\phi'}{\Delta\phi(\phi')}\;\propto\;\ln\!\frac{\phi}{\phi_0},
+```
 
 which would tie perceived extent tightly to local discrimination density: a region of denser just‑noticeable differences would, other things equal, yield larger perceived extent. On a Stevensian account the suprathreshold magnitude is an independent power function,
 
-$$\psi(\phi)=k\,\phi^{\beta},$$
+```math
+\psi(\phi)=k\,\phi^{\beta},
+```
 
 that need not track discrimination density at all.<sup><a name="cite_ref-38" href="#cite_note-38">[38]</a></sup> (These scaling laws are treated in [[Psychophysical Scaling]].) Empirically the two come apart — suprathreshold size estimates can be insensitive to factors that strongly affect thresholds — and the two‑point threshold is in any case a poor index of acuity because it is confounded by stimulus intensity.<sup><a name="cite_ref-39" href="#cite_note-39">[39]</a></sup> Whether the tactile anisotropy is fundamentally a discrimination‑density (Fechnerian) effect arising from receptive‑field geometry, or a suprathreshold (Stevensian) magnitude effect arising from a distorted body model, is unresolved; the careful statement is that perceived tactile distance varies systematically with skin region and orientation by an amount that is dissociable from two‑point acuity.
 
@@ -204,11 +222,15 @@ Combining modalities first requires expressing them in compatible reference fram
 
 The dominant quantitative framework treats each modality as supplying an estimate together with a measure of its reliability, and combines them to minimise variance. If cue $i$ provides an estimate $\hat s_i$ that is Gaussian about the true location $s$,
 
-$$p(\hat s_i \mid s) = \mathcal{N}(\hat s_i;\,s,\,\sigma_i^2),$$
+```math
+p(\hat s_i \mid s) = \mathcal{N}(\hat s_i;\,s,\,\sigma_i^2),
+```
 
 then, under a flat prior, the maximum‑likelihood (and Bayesian posterior‑mean) combined estimate is the precision‑weighted average
 
-$$\hat s = \sum_i w_i\,\hat s_i,\qquad w_i = \frac{1/\sigma_i^2}{\sum_j 1/\sigma_j^2},\qquad \frac{1}{\sigma^2} = \sum_i \frac{1}{\sigma_i^2},$$
+```math
+\hat s = \sum_i w_i\,\hat s_i,\qquad w_i = \frac{1/\sigma_i^2}{\sum_j 1/\sigma_j^2},\qquad \frac{1}{\sigma^2} = \sum_i \frac{1}{\sigma_i^2},
+```
 
 where the *precision* is the inverse variance $1/\sigma_i^2$. The combined variance is smaller than that of any single cue, $\sigma^2 \le \min_i \sigma_i^2$, so the fused percept is sharper than either input. This is precisely the "point with a variance" picture: each modality contributes a likelihood — a location with a spread — and the percept is their normalised product. The same holds in more than one dimension, with the scalar precision replaced by an inverse covariance matrix,
 
@@ -234,7 +256,9 @@ The optimality is, however, only approximate. A large pre‑registered study of 
 
 Fusing two estimates is appropriate only if they share a common cause. **Causal‑inference** models add this prior step: the perceptual system effectively estimates the probability that two signals arise from the same location, with a latent cause variable $C$,
 
-$$p(C \mid \hat s_1, \hat s_2) \propto p(\hat s_1, \hat s_2 \mid C)\,p(C),$$
+```math
+p(C \mid \hat s_1, \hat s_2) \propto p(\hat s_1, \hat s_2 \mid C)\,p(C),
+```
 
 and integrates when a common cause is probable but segregates the estimates when it is not, which is why fusion breaks down at large spatial disparity.<sup><a name="cite_ref-55" href="#cite_note-55">[55]</a></sup> This generalises simple reliability weighting and predicts the limits of integration.
 

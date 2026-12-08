@@ -4,7 +4,7 @@ A **barycentric algebra** is an algebraic structure that axiomatises the operati
 
 ## Definition
 
-A barycentric algebra is a set $B$ equipped with a family of binary operations $\{c_\lambda\}_{\lambda \in (0,1)}$, where each $c_\lambda : B \times B \to B$ is written $c_\lambda(x, y)$ or $\lambda x + (1-\lambda)y$, satisfying the following axioms:<sup><a name="cite_ref-1" href="#cite_note-1">[1]</a></sup>
+A barycentric algebra is a set $B$ equipped with a family of binary operations $`\{c_\lambda\}_{\lambda \in (0,1)}`$, where each $c_\lambda : B \times B \to B$ is written $c_\lambda(x, y)$ or $\lambda x + (1-\lambda)y$, satisfying the following axioms:<sup><a name="cite_ref-1" href="#cite_note-1">[1]</a></sup>
 
 **Idempotency.** For all $x \in B$ and all $\lambda \in (0,1)$:
 
@@ -16,9 +16,11 @@ $$c_\lambda(x, y) = c_{1-\lambda}(y, x)$$
 
 **Skew-associativity.** For all $x, y, z \in B$ and all $\lambda, \mu \in (0,1)$ such that $\lambda\mu \neq 1$:
 
-$$c_\lambda(c_\mu(x, y), z) = c_{\lambda\mu}\!\left(x,\; c_{\frac{\lambda - \lambda\mu}{1 - \lambda\mu}}(y, z)\right)$$
+```math
+c_\lambda(c_\mu(x, y), z) = c_{\lambda\mu}\!\left(x,\; c_{\frac{\lambda - \lambda\mu}{1 - \lambda\mu}}(y, z)\right)
+```
 
-The skew-associativity axiom ensures that the two ways of combining three elements — first mixing $x$ with $y$, then mixing the result with $z$, versus first mixing $y$ with $z$, then mixing $x$ with the result — agree when the parameters are adjusted appropriately. The parameter transformation $(\lambda, \mu) \mapsto \bigl(\lambda\mu,\; \frac{\lambda - \lambda\mu}{1 - \lambda\mu}\bigr)$ is precisely what ensures consistency with the interpretation as weighted averages.<sup><a name="cite_ref-1_1" href="#cite_note-1">[1]</a></sup>
+The skew-associativity axiom ensures that the two ways of combining three elements — first mixing $x$ with $y$, then mixing the result with $z$, versus first mixing $y$ with $z$, then mixing $x$ with the result — agree when the parameters are adjusted appropriately. The parameter transformation $`(\lambda, \mu) \mapsto \bigl(\lambda\mu,\; \frac{\lambda - \lambda\mu}{1 - \lambda\mu}\bigr)`$ is precisely what ensures consistency with the interpretation as weighted averages.<sup><a name="cite_ref-1_1" href="#cite_note-1">[1]</a></sup>
 
 ## Properties
 
@@ -26,7 +28,9 @@ Every convex subset of a real vector space is a barycentric algebra under the us
 
 A barycentric algebra is a special case of a **mode** — an algebra that is both idempotent and **entropic** (every operation is a homomorphism with respect to every other operation).<sup><a name="cite_ref-1_3" href="#cite_note-1">[1]</a></sup> The entropic condition is:
 
-$$c_\lambda\bigl(c_\mu(x, y),\; c_\mu(z, w)\bigr) = c_\mu\bigl(c_\lambda(x, z),\; c_\lambda(y, w)\bigr)$$
+```math
+c_\lambda\bigl(c_\mu(x, y),\; c_\mu(z, w)\bigr) = c_\mu\bigl(c_\lambda(x, z),\; c_\lambda(y, w)\bigr)
+```
 
 This says that the order in which two mixing operations are applied does not matter — a commutativity condition on the operations themselves.
 
@@ -41,18 +45,20 @@ Barycentric algebras admit several equivalent descriptions in different mathemat
 - **Algebras over the distribution monad.** The finite distribution monad $D$ on the category of sets sends a set $X$ to the set of finitely-supported probability distributions on $X$. An algebra for this monad is precisely a set with a well-defined convex combination operation satisfying the barycentric algebra axioms.<sup><a name="cite_ref-2" href="#cite_note-2">[2]</a></sup><sup><a name="cite_ref-3" href="#cite_note-3">[3]</a></sup>
 - **Convex spaces.** Fritz defines a convex space as a set with a family of $n$-ary operations (formal convex combinations $\sum_{i=1}^n \lambda_i x_i$ with $\lambda_i \geq 0$, $\sum \lambda_i = 1$) satisfying axioms that generalise the barycentric algebra axioms to arbitrary finite arities.<sup><a name="cite_ref-4" href="#cite_note-4">[4]</a></sup> Every barycentric algebra generates a convex space, and conversely, every convex space restricts to a barycentric algebra via its binary operations.
 - **Semimodules.** A barycentric algebra can be viewed as a semimodule over the semiring $([0,1], \tilde{+}, \cdot)$, where $\tilde{+}$ is addition truncated at 1.<sup><a name="cite_ref-5" href="#cite_note-5">[5]</a></sup>
-- **Operads.** The convex combination operations $\{c_\lambda : \lambda \in [0,1]\}$ form an operad, and barycentric algebras are the algebras over this operad.<sup><a name="cite_ref-6" href="#cite_note-6">[6]</a></sup>
+- **Operads.** The convex combination operations $`\{c_\lambda : \lambda \in [0,1]\}`$ form an operad, and barycentric algebras are the algebras over this operad.<sup><a name="cite_ref-6" href="#cite_note-6">[6]</a></sup>
 
 ## Relation to simplices
 
-The standard $n$-simplex $\Delta^n = \{(\lambda_0, \ldots, \lambda_n) \in \mathbb{R}^{n+1}_{\geq 0} : \sum \lambda_i = 1\}$ is a barycentric algebra, and every finite-dimensional barycentric algebra that is generated by finitely many *extreme points* (points that cannot be expressed as non-trivial convex combinations of other points) is isomorphic to a simplex or a convex subset of a simplex.<sup><a name="cite_ref-4_1" href="#cite_note-4">[4]</a></sup>
+The standard $n$-simplex $`\Delta^n = \{(\lambda_0, \ldots, \lambda_n) \in \mathbb{R}^{n+1}_{\geq 0} : \sum \lambda_i = 1\}`$ is a barycentric algebra, and every finite-dimensional barycentric algebra that is generated by finitely many *extreme points* (points that cannot be expressed as non-trivial convex combinations of other points) is isomorphic to a simplex or a convex subset of a simplex.<sup><a name="cite_ref-4_1" href="#cite_note-4">[4]</a></sup>
 
 A simplex can be defined recursively without reference to convexity:
 
 - A **0-simplex** is a single point $v_0$.
 - A **$k$-simplex** is the join of a $(k-1)$-simplex $S$ with a point $v_k$ not in the affine hull of $S$:
 
-$$\mathrm{Join}(S, v_k) = \{\lambda s + (1-\lambda) v_k : s \in S,\; \lambda \in [0,1]\}$$
+```math
+\mathrm{Join}(S, v_k) = \{\lambda s + (1-\lambda) v_k : s \in S,\; \lambda \in [0,1]\}
+```
 
 This recursive construction produces the standard simplex as a special case and highlights the role of the convex combination operation at each stage.
 

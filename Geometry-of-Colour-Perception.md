@@ -32,7 +32,7 @@ When three real primaries (such as the R, G, B phosphors of a display) are chose
 
 H.L. Resnikoff showed in 1974 that, under Schrödinger's axioms supplemented with a **homogeneity hypothesis** (that background adaptation acts transitively on perceived colour space), there are only two possible geometric structures for $\mathcal{P}$:<sup><a name="cite_ref-5_2" href="#cite_note-5">[5]</a></sup>
 
-1. $\mathcal{P} \cong \mathbb{R}_{>0}^3$, the positive octant with componentwise multiplication (corresponding to independent channels).
+1. $`\mathcal{P} \cong \mathbb{R}_{>0}^3`$, the positive octant with componentwise multiplication (corresponding to independent channels).
 2. $\mathcal{P} \cong \mathrm{Pos}(3)$, the cone of $3 \times 3$ positive-definite symmetric matrices (corresponding to channels with interactions).
 
 In each case, Resnikoff derived a unique (up to constants) Riemannian metric invariant under the group of background transformations. The first case yields a metric in which the three channels contribute independently; the second yields a richer geometry with cross-channel terms. Subsequent work has shown that the Riemannian metrics singled out by Resnikoff are not fully compatible with certain psychophysical phenomena such as the crispening effect, motivating further research on perceptual colour metrics.<sup><a name="cite_ref-5_3" href="#cite_note-5">[5]</a></sup>

@@ -28,7 +28,9 @@ In 1947 the group extended the method above threshold.<sup><a name="cite_ref-1_1
 
 Let $\Delta\phi(\phi)$ denote the JND at irradiance $\phi$, and $\phi_0$ the pain threshold. If every JND corresponds to the same subjective increment—Fechner's assumption—then pain measured in JNDs is
 
-$$N(\phi) = \int_{\phi_0}^{\phi} \frac{dx}{\Delta\phi(x)}, \qquad D(\phi) = \tfrac{1}{2}\,N(\phi),$$
+```math
+N(\phi) = \int_{\phi_0}^{\phi} \frac{dx}{\Delta\phi(x)}, \qquad D(\phi) = \tfrac{1}{2}\,N(\phi),
+```
 
 where $D$ is pain in dols. If [Weber's law](https://en.wikipedia.org/wiki/Weber%E2%80%93Fechner_law) holds with Weber fraction $c$, so that each JND multiplies the stimulus by $1+c$, the count becomes logarithmic:
 
@@ -50,7 +52,9 @@ Eleanor R. Adair, Joseph C. Stevens and Lawrence E. Marks revisited the dol scal
 
 Their data were well fitted by a power law measured from threshold,
 
-$$\psi = k\,(\phi - \phi_0)^{\beta},$$
+```math
+\psi = k\,(\phi - \phi_0)^{\beta},
+```
 
 with exponents $\beta$ of 1.00, 1.03, 1.00 and 1.09 in the four experiments. The threshold $\phi_0$ was treated as a free parameter and chosen to maximise linearity in log–log coordinates; plotted against raw irradiance, the same data were concave downward. Fitted values of $\phi_0$ (160–181 mcal·s⁻¹·cm⁻²) were close to thresholds measured independently with a Békésy staircase (about 170) and within the range reported in the literature (182–228). Individual exponents in one experiment ranged from 0.53 to 1.95 with a mean of 1.01, a larger spread than typical for other modalities.<sup><a name="cite_ref-6_3" href="#cite_note-6">[6]</a></sup>
 

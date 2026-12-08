@@ -46,13 +46,13 @@ A **category** generalizes *two* structures you already know, which is why it si
 
 This is where your instinct lands. The home of optimization is the **ordered field $(\mathbb{R},+,\le)$**, which wears *both* faces at once: a group (the $+$ structure, with the scaling/translation laws of §0.1) and a total order (the $\le$ structure, giving min/max). A category is not *literally* a partially ordered group — but it is exactly the common generalization of the group face and the order face that $(\mathbb{R},+,\le)$ carries simultaneously. The two faces then split across this tutorial: the **group/automorphism face** drives the scaling–translation invariants (§2), the **order face** drives min/max duality and limits (§1, §3, §5).
 
-**Formal definitions.** A category $\mathcal{C}$ has: objects; for each pair $(A,B)$ a set of **morphisms** $A\to B$; an **identity** $\mathrm{id}_A$ per object; and **composition** $g\circ f\colon A\to C$ for $f\colon A\to B$, $g\colon B\to C$, satisfying associativity $(h\circ g)\circ f=h\circ(g\circ f)$ and units $\mathrm{id}_B\circ f=f=f\circ\mathrm{id}_A$. A morphism $f$ is an **isomorphism** if it has a two-sided inverse; then $A\cong B$ ("the same, in this category"). *Which* maps count as morphisms decides what "the same" means — a recurring theme. A **functor** $F\colon\mathcal{C}\to\mathcal{D}$ sends objects and morphisms across, preserving identities and composition. The **opposite** $\mathcal{C}^{\mathrm{op}}$ reverses every arrow.
+**Formal definitions.** A category $\mathcal{C}$ has: objects; for each pair $(A,B)$ a set of **morphisms** $A\to B$; an **identity** $`\mathrm{id}_A`$ per object; and **composition** $g\circ f\colon A\to C$ for $f\colon A\to B$, $g\colon B\to C$, satisfying associativity $(h\circ g)\circ f=h\circ(g\circ f)$ and units $`\mathrm{id}_B\circ f=f=f\circ\mathrm{id}_A`$. A morphism $f$ is an **isomorphism** if it has a two-sided inverse; then $A\cong B$ ("the same, in this category"). *Which* maps count as morphisms decides what "the same" means — a recurring theme. A **functor** $F\colon\mathcal{C}\to\mathcal{D}$ sends objects and morphisms across, preserving identities and composition. The **opposite** $\mathcal{C}^{\mathrm{op}}$ reverses every arrow.
 
 Under the order-as-category bridge: a **monotone map is a functor** between thin categories; the **opposite category is the order dual** of §0.1; the **meet is the product/limit**, the **join the coproduct/colimit**. Hence **minimization is a limit, maximization a colimit** (Fong & Spivak, *Seven Sketches in Compositionality*, CUP 2019, Ch. 1–2; Awodey, *Category Theory*, OUP 2010, Ch. 5).
 
 ### 0.3 Optimization problems
 
-An **optimization problem** (minimization convention) is a pair $P=(X,f)$: feasible set $X$ and objective $f\colon X\to\overline{\mathbb{R}}$, usually with $X=\{x\in D: g_i(x)\le0,\ h_j(x)=0\}$. The **optimal value** is $p^\star=\inf_{x\in X}f(x)=\bigwedge_{x\in X}f(x)$ (a meet/limit); the **optimal set** is $\arg\min_X f$ (possibly empty). A maximization problem is the order-dual (§1). Two problems are **equivalent** (Boyd & Vandenberghe's informal sense) if a solution of each yields a solution of the other; §4 makes this "isomorphic in a category $\mathbf{Opt}$."
+An **optimization problem** (minimization convention) is a pair $P=(X,f)$: feasible set $X$ and objective $f\colon X\to\overline{\mathbb{R}}$, usually with $`X=\{x\in D: g_i(x)\le0,\ h_j(x)=0\}`$. The **optimal value** is $p^\star=\inf_{x\in X}f(x)=\bigwedge_{x\in X}f(x)$ (a meet/limit); the **optimal set** is $\arg\min_X f$ (possibly empty). A maximization problem is the order-dual (§1). Two problems are **equivalent** (Boyd & Vandenberghe's informal sense) if a solution of each yields a solution of the other; §4 makes this "isomorphic in a category $\mathbf{Opt}$."
 
 ---
 
@@ -85,13 +85,15 @@ Invariance is **graded** by how much structure the functor keeps:
 "What is invariant" is **set by the morphism class you allow** — the core categorical idea, concrete.
 
 **Worked example: expectation as a linear optimization problem.** A central B&V-style problem is minimizing an **expected** objective — stochastic optimization / empirical risk minimization:
-$$\min_x\ \mathbb{E}_{\omega}\bigl[c(x,\omega)\bigr]=\min_x\ \textstyle\sum_\omega p(\omega)\,c(x,\omega).$$
-Expectation is a **linear functional** in the cost vector, so this is the linear-objective case, and its invariance is *exactly* the affine invariant above: $\mathbb{E}[a\,c+b]=a\,\mathbb{E}[c]+b$, so for $a>0$ the minimizer is unchanged. Empirical risk $\tfrac1n\sum_i \ell(x;z_i)$ is the special case with empirical distribution $p(\omega)=1/n$; the population objective is the same meet over the true distribution. This is why "expectation $\leftrightarrow$ linearity $\leftrightarrow$ learning" is not three facts but one — it is the linear instance of §2's invariance.
+```math
+\min_x\ \mathbb{E}_{\omega}\bigl[c(x,\omega)\bigr]=\min_x\ \textstyle\sum_\omega p(\omega)\,c(x,\omega).
+```
+Expectation is a **linear functional** in the cost vector, so this is the linear-objective case, and its invariance is *exactly* the affine invariant above: $`\mathbb{E}[a\,c+b]=a\,\mathbb{E}[c]+b`$, so for $a>0$ the minimizer is unchanged. Empirical risk $\tfrac1n\sum_i \ell(x;z_i)$ is the special case with empirical distribution $p(\omega)=1/n$; the population objective is the same meet over the true distribution. This is why "expectation $\leftrightarrow$ linearity $\leftrightarrow$ learning" is not three facts but one — it is the linear instance of §2's invariance.
 
 > **Same vs. different — the linear/nonlinear contrast (probabilistic form).**
 > **Same.** $\mathbb{E}$ commutes with affine maps: $\mathbb{E}[ac+b]=a\mathbb{E}c+b$. Scaling/translating an expected objective leaves the argmin fixed.
 > **Different (geometry survives algebra changes, but curvature doesn't commute).** $\mathbb{E}$ does **not** commute with nonlinear $g$: $\mathbb{E}[g(c)]\ne g(\mathbb{E}c)$ (Jensen). Equivalently $\mathbb{E}$ preserves $+$ and positive scaling but **bends meet/join**: $\mathbb{E}[\min(f,g)]\le\min(\mathbb{E}f,\mathbb{E}g)$. This one failure is exactly why **risk-neutral** ($\min\mathbb{E}[c]$) and **risk-sensitive** ($\min\mathbb{E}[g(c)]$, $g$ convex) objectives genuinely differ — a §2 "wrong transform moves the argmin," now driven by curvature interacting with averaging.
-> **Different (non-stochastic version).** $\min_x\|Ax-b\|_2$ vs. $\min_x\|Ax-b\|_2^2$: $\psi_0(u)=u^2$ is increasing (argmin same) but **not affine**, so value, gradient, and conditioning change — $\|\cdot\|_2$ is nonsmooth at $0$, its square smooth. "Preserves the solution" and "preserves the landscape" part ways precisely at the linear/nonlinear boundary.
+> **Different (non-stochastic version).** $`\min_x\|Ax-b\|_2`$ vs. $`\min_x\|Ax-b\|_2^2`$: $\psi_0(u)=u^2$ is increasing (argmin same) but **not affine**, so value, gradient, and conditioning change — $`\|\cdot\|_2`$ is nonsmooth at $0$, its square smooth. "Preserves the solution" and "preserves the landscape" part ways precisely at the linear/nonlinear boundary.
 > **Different (argmin breaks).** Drop monotonicity — $\psi_0(u)=(u-1)^2$ on a nonnegative objective — and even the ordinal invariant fails. Monotonicity is the load-bearing hypothesis.
 
 
@@ -101,7 +103,7 @@ Expectation is a **linear functional** in the cost vector, so this is the linear
 
 > **Valence aside (skippable; the project tie-in).** Brian Tomasik, *Do Artificial Reinforcement-Learning Agents Matter Morally?* (2014, arXiv:1410.8233), frames valence as the brain's "currency of value," with reward magnitude approximating an event's value — a scaling/expected-value claim. Two cautions fall straight out of this section: (i) if valence is an **interval scale** (like vNM utility) it is meaningful only up to positive-affine $av+b$ — "more positive than" is meaningful, "twice as positive" is not; ratio claims ("twice the suffering") assert a **ratio scale** (fix the zero), a substantive extra commitment. (ii) Because $\mathbb{E}$ does not commute with nonlinear transforms, *expected valence* and *valence of the expected outcome* differ — worth keeping explicit. Both sides: the scaling story gives valence a clean place in an expected-value calculus, but silently picks a measurement scale the math cannot settle alone.
 
-> **Overhead check.** Writing "$\arg\min f=\arg\min(2f+3)$" categorically is longer than the fact. The gain is the ordinal/cardinal/ratio ladder — seeing scale-dependence as a choice of morphism class (what the valence question needs). *Why* expectation is linear has a deeper home — convex spaces are the algebras of the distribution monad (Fritz, *Convex Spaces I*, arXiv:0903.5522, 2009; after Świrszcz 1974) — but that is the "why," overhead for *doing* an ERM calculation.
+> **Overhead check.** Writing "$`\arg\min f=\arg\min(2f+3)`$" categorically is longer than the fact. The gain is the ordinal/cardinal/ratio ladder — seeing scale-dependence as a choice of morphism class (what the valence question needs). *Why* expectation is linear has a deeper home — convex spaces are the algebras of the distribution monad (Fritz, *Convex Spaces I*, arXiv:0903.5522, 2009; after Świrszcz 1974) — but that is the "why," overhead for *doing* an ERM calculation.
 
 > **Exercise 2.1 (complementary).** Exhibit an increasing $\psi_0$ turning a quasiconvex objective convex without moving the argmin, and one destroying convexity while keeping it. Conclude convexity lives *above* the ordinal layer.
 
@@ -113,11 +115,13 @@ Expectation is a **linear functional** in the cost vector, so this is the linear
 
 Boyd & Vandenberghe's **epigraph form** (§4.2.4): $\min_x f_0(x)\iff\min_{x,t}t$ s.t. $f_0(x)\le t$.
 
-**Reading.** With $\mathrm{epi}\,f_0=\{(x,t):f_0(x)\le t\}$,
-$$f_0(x)=\bigwedge\{t:(x,t)\in\mathrm{epi}\,f_0\},\qquad \min_x f_0(x)=\bigwedge_{(x,t)\in\mathrm{epi}\,f_0}t,$$
+**Reading.** With $`\mathrm{epi}\,f_0=\{(x,t):f_0(x)\le t\}`$,
+```math
+f_0(x)=\bigwedge\{t:(x,t)\in\mathrm{epi}\,f_0\},\qquad \min_x f_0(x)=\bigwedge_{(x,t)\in\mathrm{epi}\,f_0}t,
+```
 so the value is literally a **meet (limit)** over the epigraph. Lower-semicontinuous functions are exactly those with **closed** epigraph — the hook for §5.
 
-**Concrete morphism.** Chebyshev approximation $\min_x\|Ax-b\|_\infty$ becomes the LP $\min_{x,t}t$ s.t. $-t\mathbf1\le Ax-b\le t\mathbf1$, via $x\mapsto(x,\|Ax-b\|_\infty)$ — value-preserving, optimizers matched: the prototype iso of §4.
+**Concrete morphism.** Chebyshev approximation $`\min_x\|Ax-b\|_\infty`$ becomes the LP $\min_{x,t}t$ s.t. $-t\mathbf1\le Ax-b\le t\mathbf1$, via $`x\mapsto(x,\|Ax-b\|_\infty)`$ — value-preserving, optimizers matched: the prototype iso of §4.
 
 > **Same vs. different.** Epigraph form is an *equivalence* (value-preserving bijection on solutions): same problem, nicer shape. Contrast a *relaxation* — drop the lower bound to get $\min_{x,t}t$ s.t. $Ax-b\le t\mathbf1$ — which enlarges the feasible set and can lower the optimum: a *different* problem that merely bounds the original (the §5 gap in embryo). Same-looking constraint surgery; one move is an iso, the other a one-sided bound.
 
@@ -136,9 +140,9 @@ Now objects are *whole problems*, housing the rest of B&V's transformations.
 - **Partial minimization**: $\min_{x,y}f(x,y)=\min_x(\min_y f(x,y))$ — order-theoretically **associativity of meets**; categorically *limits commute with limits* (inner $\min_y$ = limit over each fiber of $(x,y)\mapsto x$).
 
 > **Same vs. different — global vs. term-wise scale.**
-> **Same.** $\min_x\|Ax-b\|_2^2\equiv\min_x\tfrac12\|Ax-b\|_2^2$: global $a>0$ is a §2 automorphism, argmin fixed.
-> **Different.** $\min_x\|Ax-b\|_2^2+\lambda\|x\|_2^2$ for different $\lambda$ are *non-isomorphic*, different argmins. Scaling **one summand** is not an order-automorphism of the objective — it re-weights a tradeoff. "Scaling is free" holds for the *whole* objective, fails *term-wise*; ridge regression's entire content is that this difference is real.
-> **Different — same operation, different role.** Translating the *objective* by $m$ is free (§2); translating a *constraint threshold* is not: $\{g\le0\}\ne\{g\le1\}$. Positive-scaling a constraint is free only because it fixes the threshold $0$: $\{g\le0\}=\{2g\le0\}$ but $\{g\le1\}\ne\{2g\le1\}$. Same map "$+m$"/"$\times a$"; whether it is an iso depends entirely on *where* it acts.
+> **Same.** $`\min_x\|Ax-b\|_2^2\equiv\min_x\tfrac12\|Ax-b\|_2^2`$: global $a>0$ is a §2 automorphism, argmin fixed.
+> **Different.** $`\min_x\|Ax-b\|_2^2+\lambda\|x\|_2^2`$ for different $\lambda$ are *non-isomorphic*, different argmins. Scaling **one summand** is not an order-automorphism of the objective — it re-weights a tradeoff. "Scaling is free" holds for the *whole* objective, fails *term-wise*; ridge regression's entire content is that this difference is real.
+> **Different — same operation, different role.** Translating the *objective* by $m$ is free (§2); translating a *constraint threshold* is not: $`\{g\le0\}\ne\{g\le1\}`$. Positive-scaling a constraint is free only because it fixes the threshold $0$: $`\{g\le0\}=\{2g\le0\}`$ but $`\{g\le1\}\ne\{2g\le1\}`$. Same map "$`+m`$"/"$`\times a`$"; whether it is an iso depends entirely on *where* it acts.
 
 > **Overhead check.** Making $\mathbf{Opt}$ fully rigorous is fiddly — you must fix whether morphisms preserve value strictly or up to a §2 transform, and whether they respect constraints or only feasibility; different choices give different iso-classes. That difficulty is *useful*: it shows "equivalent problem" is underspecified until you name the morphisms — B&V's own caveat, made structural.
 
@@ -149,31 +153,33 @@ Now objects are *whole problems*, housing the rest of B&V's transformations.
 ## 5. Lagrange / Fenchel duality as a Galois connection — the payoff
 
 The object is the **convex conjugate** (Legendre–Fenchel transform), generalizing Lagrange duality (Rockafellar, *Convex Analysis*, Princeton 1970; B&V §3.3, Ch. 5):
-$$f^*(y)=\sup_x\bigl(\langle y,x\rangle-f(x)\bigr).$$
+```math
+f^*(y)=\sup_x\bigl(\langle y,x\rangle-f(x)\bigr).
+```
 
-Two definitions used here. A **Galois connection** between posets is a pair of order-reversing maps with $f\le g^*\iff g\le f^*$ — an **adjunction between thin categories**. A **closure operator** $c$ is monotone, idempotent ($c\circ c=c$), and here satisfies $f^{**}\le f$; every such adjunction induces one (its **monad**).
+Two definitions used here. A **Galois connection** between posets is a pair of order-reversing maps with $`f\le g^*\iff g\le f^*`$ — an **adjunction between thin categories**. A **closure operator** $c$ is monotone, idempotent ($c\circ c=c$), and here satisfies $`f^{**}\le f`$; every such adjunction induces one (its **monad**).
 
-**Facts.** (1) Conjugation is a Galois connection (Fong & Spivak 2019, Ch. 1; the enriched-profunctor account recovering the full transform is Willerton, *The Legendre–Fenchel transform from a category theoretic perspective*, arXiv:1501.03791, 2015 — *journal of record unconfirmed*). (2) Its closure is the **biconjugate** $f\mapsto f^{**}$, whose value is the **closed convex envelope**; fixed points ($f=f^{**}$) are exactly the closed convex functions.
+**Facts.** (1) Conjugation is a Galois connection (Fong & Spivak 2019, Ch. 1; the enriched-profunctor account recovering the full transform is Willerton, *The Legendre–Fenchel transform from a category theoretic perspective*, arXiv:1501.03791, 2015 — *journal of record unconfirmed*). (2) Its closure is the **biconjugate** $`f\mapsto f^{**}`$, whose value is the **closed convex envelope**; fixed points ($`f=f^{**}`$) are exactly the closed convex functions.
 
 **Punchline — the duality gap is the failure of closure.**
 
-- **Weak duality** always holds: $f^{**}\le f$ (the adjunction inequality), i.e. dual optimum $\le$ primal optimum — no convexity needed.
+- **Weak duality** always holds: $`f^{**}\le f`$ (the adjunction inequality), i.e. dual optimum $\le$ primal optimum — no convexity needed.
 - **Strong duality** (zero gap) iff $f$ is a **fixed point** of the closure, i.e. closed convex (modulo qualifications such as Slater).
-- The **gap at $x$ is $f(x)-f^{**}(x)$**: the distance from $f$ to its convex closure.
+- The **gap at $x$ is $`f(x)-f^{**}(x)`$**: the distance from $f$ to its convex closure.
 
-**Hand-computable example.** $f(x)=\min\{(x+1)^2,(x-1)^2\}$ has $f(\pm1)=0,\ f(0)=1$; its closed convex envelope is $f^{**}=0$ on $[-1,1]$, $=f$ outside. Gap at $0$: $1-0=1$ — the closure fills in the nonconvex notch.
+**Hand-computable example.** $`f(x)=\min\{(x+1)^2,(x-1)^2\}`$ has $f(\pm1)=0,\ f(0)=1$; its closed convex envelope is $`f^{**}=0`$ on $[-1,1]$, $=f$ outside. Gap at $0$: $1-0=1$ — the closure fills in the nonconvex notch.
 
 > **Same vs. different — convex vs. nonconvex, unified.**
-> **Same (no gap).** Any closed convex $f$ is a fixed point ($f=f^{**}$): strong duality, primal = dual.
-> **Different (gap).** The double well above, *and* an integer program $f(x)=c^\top x$ on $\{0,1\}^n$ (else $+\infty$): its biconjugate replaces the vertices by their hull $[0,1]^n$ — the LP relaxation — so the **integrality gap is the same $f$-vs-$f^{**}$ phenomenon** as the notch. A nonconvex bump and an LP relaxation, unrelated-looking in a first course, are *one closure operator*. That unification is the strongest evidence the framing tracks something real.
+> **Same (no gap).** Any closed convex $f$ is a fixed point ($`f=f^{**}`$): strong duality, primal = dual.
+> **Different (gap).** The double well above, *and* an integer program $f(x)=c^\top x$ on $`\{0,1\}^n`$ (else $+\infty$): its biconjugate replaces the vertices by their hull $[0,1]^n$ — the LP relaxation — so the **integrality gap is the same $f$-vs-$`f^{**}`$ phenomenon** as the notch. A nonconvex bump and an LP relaxation, unrelated-looking in a first course, are *one closure operator*. That unification is the strongest evidence the framing tracks something real.
 
 > ┌─ **Info box: RL updates, Bellman, and order-theoretic fixed points** ─
-> The Bellman optimality operator $(Tv)(s)=\max_a(r(s,a)+\gamma\,\mathbb{E}_{s'}v(s'))$ is **monotone** on the lattice of value functions; value iteration converges to $v^\star=Tv^\star$. **Order-theoretic fixed point:** existence follows from monotonicity via **Knaster–Tarski** (Tarski, *Pacific J. Math.* 5 (1955), 285–309) — the same "fixed point of a monotone map on a poset" family as the closure operator in this section. **Tropical linearity:** the $\max$ and $+$ are the operations of the **tropical semiring** $(\mathbb{R}\cup\{-\infty\},\max,+)$; over it, dynamic-programming recursions read as matrix–vector products. (Standard/folklore; no single canonical source cited.) **Two-sided:** the order view explains convergence *structurally* (no metric), tropical algebra explains why DP feels linear; but rates and stochastic-approximation guarantees still come from contraction/metric machinery. Use both, for different questions.
+> The Bellman optimality operator $`(Tv)(s)=\max_a(r(s,a)+\gamma\,\mathbb{E}_{s'}v(s'))`$ is **monotone** on the lattice of value functions; value iteration converges to $v^\star=Tv^\star$. **Order-theoretic fixed point:** existence follows from monotonicity via **Knaster–Tarski** (Tarski, *Pacific J. Math.* 5 (1955), 285–309) — the same "fixed point of a monotone map on a poset" family as the closure operator in this section. **Tropical linearity:** the $\max$ and $+$ are the operations of the **tropical semiring** $`(\mathbb{R}\cup\{-\infty\},\max,+)`$; over it, dynamic-programming recursions read as matrix–vector products. (Standard/folklore; no single canonical source cited.) **Two-sided:** the order view explains convergence *structurally* (no metric), tropical algebra explains why DP feels linear; but rates and stochastic-approximation guarantees still come from contraction/metric machinery. Use both, for different questions.
 > └────────────────────────────────────────────────────────────────────
 
 > **Overhead check.** Lowest overhead, highest payoff: adjunction $\to$ closure $\to$ fixed point genuinely *explains* weak duality (free), strong duality (a fixed-point condition), the gap, and integrality gaps together.
 
-> **Exercise 5.1 (complementary).** Prove $f^{**}\le f$ from the definition of $f^*$ (weak duality, no convexity), then $f=f^{**}\iff f$ closed convex. You will have shown "weak always, strong iff fixed point" concretely.
+> **Exercise 5.1 (complementary).** Prove $`f^{**}\le f`$ from the definition of $`f^*`$ (weak duality, no convexity), then $`f=f^{**}\iff f`$ closed convex. You will have shown "weak always, strong iff fixed point" concretely.
 
 ---
 

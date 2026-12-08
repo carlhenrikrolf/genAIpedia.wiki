@@ -6,11 +6,15 @@ In a cross-modality matching task the observer is given a standard stimulus in o
 
 The theoretical motivation came from Stevens' power law, according to which subjective magnitude $\psi$ grows as a power function of physical intensity $\Phi$:
 
-$$\psi = k\,\Phi^{\beta}$$
+```math
+\psi = k\,\Phi^{\beta}
+```
 
 where the exponent $\beta$ is characteristic of the modality (for instance, roughly 0.6 for the loudness of a 1000 Hz tone expressed against sound pressure, and roughly 0.33 for brightness).<sup><a name="cite_ref-springer_0" href="#cite_note-springer">[1]</a></sup> If two modalities $a$ and $b$ each obey a power law, then setting $\psi_a = \psi_b$ predicts that the matching function between their physical intensities is itself a power function whose exponent is the *ratio* of the two separate exponents:
 
-$$\Phi_b \propto \Phi_a^{\,\beta_a / \beta_b}$$
+```math
+\Phi_b \propto \Phi_a^{\,\beta_a / \beta_b}
+```
 
 This yields a strong, falsifiable prediction: the exponent obtained by direct matching should equal the ratio of the exponents obtained independently by magnitude estimation. Stevens argued that the confirmation of this prediction across many modality pairs validated both the power law and the existence of a unitary subjective-intensity scale, while sidestepping objections that magnitude estimation merely measures how people use numbers.
 

@@ -175,9 +175,11 @@ The authors state the diagnostic logic explicitly: simple reinforcement predicts
 
 **Environment.** Within-patch yields deplete exponentially, each successive harvest returning a fraction $\kappa$ of the last; the initial quality of each new tree and its depletion rate are drawn randomly. Environmental richness is manipulated by lengthening the travel delay between trees, by steepening the depletion rate, or by both at once, since either reduces the rate at which apples can be earned and so lowers the opportunity cost of time. Apples are converted to money at the end of the experiment. The Marginal Value Theorem<sup><a name="cite_ref-22" href="#cite_note-22">[22]</a></sup> gives the reward-rate-maximising policy as a threshold rule: with $\rho$ the long-run average rate of the environment,
 
-$$\rho = \frac{\sum r - \sum c}{T}, \qquad \text{leave when } r(t) = \rho^{*}.$$
+```math
+\rho = \frac{\sum r - \sum c}{T}, \qquad \text{leave when } r(t) = \rho^{*}.
+```
 
-The measured quantity is therefore not the score but the signed deviation of the observed exit threshold from $\rho^{*}$, which converts behaviour into an error with a sign and a magnitude.
+The measured quantity is therefore not the score but the signed deviation of the observed exit threshold from $`\rho^{*}`$, which converts behaviour into an error with a sign and a magnitude.
 
 **Results.** Participants harvested to lower thresholds in poorer environments, the direction the theorem predicts. Against the optimal threshold there was a general tendency to overharvest — to stay too long — but this reached significance only in the long-travel-time condition ($t_9 = -2.3$, $p = .045$; all other environments $p > .1$), so the bias is weaker in this dataset than the foraging literature's steady-state results might suggest. The paper's main positive result is about mechanism: trial-by-trial decisions were better explained by an MVT threshold-learning rule, in which the threshold is estimated as a running average of previous rewards, than by temporal-difference learning.
 
@@ -193,7 +195,7 @@ The measured quantity is therefore not the score but the signed deviation of the
 
 **One trial.** A cue appears for 250 ms: a circle with one horizontal line, signalling a small potential gain. The screen goes blank for a variable anticipatory delay of about 2–2.5 s. The target flashes for a few hundred milliseconds; the participant presses. Feedback follows: "+$0.20. Total: $4.60."
 
-**Environment.** Trials run about 6 s each with no pauses between them, which the authors state is intended to maximise engagement and minimise distraction.<sup><a name="cite_ref-25" href="#cite_note-25">[25]</a></sup> Cue types cross valence (gain, loss, neutral) with magnitude, the original contrasts including large ($+\$5.00$) against small ($+\$0.20$) gains and the corresponding losses.<sup><a name="cite_ref-26" href="#cite_note-26">[26]</a></sup> In standard implementations target duration is adapted online from a pre-scan reaction-time assessment so that each participant succeeds on roughly two-thirds of trials, which equates difficulty and keeps earnings comparable across people. The adaptive staircase is sufficiently canonical that published variants describe themselves by departing from it.<sup><a name="cite_ref-57" href="#cite_note-57">[57]</a></sup> The temporal separation of cue, delay, target and outcome is the design's entire purpose: it allows anticipation-related and outcome-related activity to be modelled as separate regressors.
+**Environment.** Trials run about 6 s each with no pauses between them, which the authors state is intended to maximise engagement and minimise distraction.<sup><a name="cite_ref-25" href="#cite_note-25">[25]</a></sup> Cue types cross valence (gain, loss, neutral) with magnitude, the original contrasts including large ($`+\$5.00`$) against small ($`+\$0.20`$) gains and the corresponding losses.<sup><a name="cite_ref-26" href="#cite_note-26">[26]</a></sup> In standard implementations target duration is adapted online from a pre-scan reaction-time assessment so that each participant succeeds on roughly two-thirds of trials, which equates difficulty and keeps earnings comparable across people. The adaptive staircase is sufficiently canonical that published variants describe themselves by departing from it.<sup><a name="cite_ref-57" href="#cite_note-57">[57]</a></sup> The temporal separation of cue, delay, target and outcome is the design's entire purpose: it allows anticipation-related and outcome-related activity to be modelled as separate regressors.
 
 **Results.** Anticipation of increasing monetary reward selectively recruited nucleus accumbens, while anticipation of increasing punishment did not; anticipation of both rewards and punishments activated a different region. The task became the standard instrument for reward processing in psychiatric neuroimaging.
 
@@ -277,7 +279,9 @@ The participant is instructed to maximise reward, but the measured quantity is a
 
 **Environment.** Mixed blocks of gain trials, loss trials and mixed trials, with certain amounts and gamble outcomes varied so as to decorrelate expected value from realised outcome. In the laboratory version participants completed 30 choice trials with 12 happiness probes per play; a smartphone replication gathered 18,420 participants. The authors state that the task version used allowed the effects of expectations at choice and at outcome to be dissociated, and permitted a stringent test in which the prediction-error term is decomposed into rewards and expectations separately. The fitted model weights recent certain rewards, gamble expected values and gamble prediction errors with exponential decay:
 
-$$\text{Happiness}(t) = w_0 + w_1\!\!\sum_{j=1}^{t}\gamma^{\,t-j}CR_j + w_2\!\!\sum_{j=1}^{t}\gamma^{\,t-j}EV_j + w_3\!\!\sum_{j=1}^{t}\gamma^{\,t-j}RPE_j$$
+```math
+\text{Happiness}(t) = w_0 + w_1\!\!\sum_{j=1}^{t}\gamma^{\,t-j}CR_j + w_2\!\!\sum_{j=1}^{t}\gamma^{\,t-j}EV_j + w_3\!\!\sum_{j=1}^{t}\gamma^{\,t-j}RPE_j
+```
 
 with all three weights positive. The same parameterisation — a baseline $w_0$, weights on certain rewards, expected values and prediction errors, and a forgetting factor $\gamma$ — is implemented as the `rdt_happiness` model in the hBayesDM package.<sup><a name="cite_ref-55_1" href="#cite_note-55">[55]</a></sup>
 

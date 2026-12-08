@@ -41,11 +41,11 @@ mindmap
   root((LLM<br/>introspection))
     Behavioral self-prediction
       Predict own behavior in hypotheticals
-      Cross-model control (M1 vs M2)
+      Cross-model control #40;M1 vs M2#41;
       Self-model persists after behavior change
     Calibration / self-evaluation
-      P(True) on own answers
-      P(IK) "I know"
+      P#40;True#41; on own answers
+      P#40;IK#41; "I know"
       Confidence tracks accuracy
     Causal interventions
       Concept injection into activations
@@ -61,7 +61,9 @@ mindmap
 
 Binder and colleagues fine-tune a model to predict properties of its *own* future behavior in hypothetical scenarios — for example, "Given the input $P$, would your output favor the short- or long-term option?"<sup><a name="cite_ref-binder_1" href="#cite_note-binder">[2]</a></sup> The key experimental control is a second model. Let $M_1$ be the model under test and $M_2$ a different model that is trained on $M_1$'s ground-truth behavior. If $M_1$'s self-predictions merely reflected training-derived knowledge, then $M_2$ — given the same data about $M_1$ — should predict $M_1$ at least as well. The introspection hypothesis instead predicts a *self-advantage*:
 
-$$\operatorname{Acc}\big(M_1 \text{ predicting } M_1\big) \;>\; \operatorname{Acc}\big(M_2 \text{ predicting } M_1\big),$$
+```math
+\mathrm{Acc}\big(M_1 \text{ predicting } M_1\big) \;>\; \mathrm{Acc}\big(M_2 \text{ predicting } M_1\big),
+```
 
 even when $M_2$ is the stronger model overall. Across experiments with GPT-4, GPT-4o, and Llama-3 models, each fine-tuned to predict itself, $M_1$ outperformed $M_2$ at predicting $M_1$, which the authors interpret as evidence of privileged access to its own behavioral tendencies.<sup><a name="cite_ref-binder_2" href="#cite_note-binder">[2]</a></sup> A stronger test followed: after the researchers deliberately modified $M_1$'s ground-truth behavior through further fine-tuning, $M_1$ continued to predict its *new* behavior accurately — a self-model that updates with the model rather than tracking a fixed training distribution.<sup><a name="cite_ref-binder_3" href="#cite_note-binder">[2]</a></sup> The same study reports a clear boundary: introspection was elicited on simple, single-step tasks but failed on more complex tasks and on those requiring out-of-distribution generalization.<sup><a name="cite_ref-binder_4" href="#cite_note-binder">[2]</a></sup>
 
