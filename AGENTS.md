@@ -26,9 +26,36 @@ Using tables is encouraged when appropriate.
 
 Making diagrams in [Mermaid](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams) is encouraged when appropriate. Useful kinds of diagrams include, but are not limited to: [flowcharts](https://mermaid.ai/open-source/syntax/flowchart.html), [state diagrams](https://mermaid.ai/open-source/syntax/stateDiagram.html), [pie charts](https://mermaid.ai/open-source/syntax/pie.html), [quadrant charts](https://mermaid.ai/open-source/syntax/quadrantChart.html) (scatter plot), [mindmaps](https://mermaid.ai/open-source/syntax/mindmap.html) (tree), [timelines](https://mermaid.ai/open-source/syntax/timeline.html), [xy charts](https://mermaid.ai/open-source/syntax/xyChart.html) (line plots), [radar](https://mermaid.ai/open-source/syntax/radar.html) (spiderweb), [treemaps](https://mermaid.ai/open-source/syntax/treemap.html) ("square pie"), [Venn diagrams](https://mermaid.ai/open-source/syntax/venn.html), and [treeview](https://mermaid.ai/open-source/syntax/treeView.html) (cladogram).
 
+A Mermaid syntax error does not fail quietly: the whole diagram is replaced by an "Unable to render rich display" box. Common pitfalls:
+
+- **Mindmaps:** brackets in node text define the node's shape, so `P(True) on own answers` is a parse error and `Control (M1 vs M2)` silently becomes a rounded node reading "M1 vs M2". Write literal parentheses as Mermaid entity codes: `P#40;True#41; on own answers`. Use brackets only for intended shapes, e.g. `root((Topic))`.
+- **Flowcharts:** put labels containing brackets, quotes or other punctuation in double quotes: `A["f(x) = 0"] --> B`.
+- **Timelines:** `:` separates events, so a colon inside an event's text starts a new event.
+
 ## Mathematics
 
-You can assume a deep knowledge of applied mathematics (but not necessarily of pure). Using latex is encouraged whenever relevant. `$...$` is appropriate for inline mathematics and, e.g., `$$...$$` can be used for larger expression. It is good practice to relate mathematics to examples. Motivational examples relate the formalism to real-world natural processes and engineering problems. Explaining a differential equation through chemical dynamics is a motivational example. Illustrative examples sacrifice realism for clarity and use analogies to explain concepts. Explaining epistemic logic through the muddy children problem is an illustrative example.
+You can assume a deep knowledge of applied mathematics (but not necessarily of pure). Using LaTeX is encouraged whenever relevant (see [LaTeX syntax on this wiki](#latex-syntax-on-this-wiki) below for how to write it so that it renders). It is good practice to relate mathematics to examples. Motivational examples relate the formalism to real-world natural processes and engineering problems. Explaining a differential equation through chemical dynamics is a motivational example. Illustrative examples sacrifice realism for clarity and use analogies to explain concepts. Explaining epistemic logic through the muddy children problem is an illustrative example.
+
+### LaTeX syntax on this wiki
+
+The wiki applies Markdown formatting *inside* plain `$...$` and `$$...$$` before the formula is typeset. A backslash before punctuation is silently dropped (`\;=\;` renders as `;=;`, `\{x\}` as `{x}`, `\|x\|` as `|x|`), and `_` or `*` next to punctuation is read as italics, which splits the formula and leaves raw LaTeX on the page. GitHub's two protected forms avoid this:
+
+- **Display math:** always use a fenced `math` block, never `$$...$$`:
+  ````
+  ```math
+  M_t = \lambda\sum_{j \lt t}(1-\lambda)^{\,t-1-j} A_j
+  ```
+  ````
+- **Inline math:** plain `$...$` is fine for simple formulas made only of letters, digits, `^`, operators such as `+ - = ( )`, and commands such as `\alpha` or `\mathbb{R}`. Use `` $`...`$ `` (dollar–backtick) instead whenever the formula contains any of:
+  - a backslash followed by punctuation: `\,` `\;` `\!` `\{` `\}` `\|` `\\` `\$`;
+  - `_` right after a non-letter (`}_`, `)_`, `\|_`), as in `\mathbb{Q}_{>0}` or `\|x\|_2`;
+  - any `*`, as in `f^*` or `f^{**}`.
+
+  Also use `` $`...`$ `` when the opening `$` directly follows a non-space character such as `–`, `/` or `"` (for example `` $1$–$`3^\circ`$ `` or `` $\psi$/$`W`$ ``); a plain `$` there is not recognised as math. When in doubt, use `` $`...`$ ``: it always works.
+- **No `\operatorname`:** it is rejected by GitHub's macro allow-list and shows a red error. Write `\mathrm{sgn}`, `\mathrm{diag}`, `\mathrm{softmax}_j` instead.
+- **`<` in display math:** write `\lt` (and `\gt`); `j<t` is read as an HTML tag even inside a `math` block.
+- **No spaces just inside the delimiters:** `$x$`, not `$ x $`.
+- **Literal dollar signs** in prose (prices) are fine as long as they are not paired with another `$` on the same line in a way that looks like a formula; inside math write `\$` within `` $`...`$ ``, e.g. `` $`+\$5.00`$ ``.
 
 ## Hyperlinks
 
@@ -76,6 +103,18 @@ The references list is a Markdown ordered list — the numbering comes from the 
 ```
 
 The bare `^` in the multi-use form is plain text (matching Wikipedia, where only the letters are clickable in a multi-use note); the anchor that catches inline `#cite_note-N` href clicks is the `<a name="cite_note-N">` wrapping that `^`.
+
+## Checking markup before publishing
+
+The script [`tools/check_wiki_markup.py`](https://raw.githubusercontent.com/wiki/carlhenrikrolf/genAIpedia/tools/check_wiki_markup.py) flags LaTeX and Mermaid that the wiki will render incorrectly, following the rules above. Agents that can run Python should run it on every page they create or edit, and must still follow the rules above when they cannot (for example in a chat app with no code execution):
+
+```
+python3 tools/check_wiki_markup.py Page-Name.md         # report problems (exit status 1 if any)
+python3 tools/check_wiki_markup.py --fix Page-Name.md   # rewrite the affected formulas in place
+python3 tools/check_wiki_markup.py                      # check every page
+```
+
+`--fix` converts at-risk inline math to `` $`...`$ ``, at-risk display math to a `math` block, `\operatorname` to `\mathrm`, `<` in display math to `\lt`, and parentheses in mindmap nodes to `#40;`/`#41;`. Review the diff afterwards. After pushing, open the page and confirm there are no red math error boxes, no raw `$...$` in the text, and no "Unable to render rich display" boxes.
 
 ## Git Commands
 After editing an entry, the agent should commit and push. If an error of any sort occurs, the human should be notified before doing anything though. Commits should be descriptive and end with a `Co-authored-by:` trailer attributing the agent that produced the edit (e.g., `Co-authored-by: Claude <noreply@anthropic.com>` or `Co-authored-by: Gemini <gemini-code-assist@google.com>`). This is of course not necessary if an agent is in a situation where it cannot access git or the repository.
